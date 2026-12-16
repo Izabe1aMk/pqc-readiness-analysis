@@ -6,7 +6,15 @@ How much can hosting, certificate and organization data tell us about whether a 
 
 ## Run the analysis
 
-Open the notebook in Colab and select **Runtime → Run all**. A CPU runtime is sufficient. The notebook downloads a fixed snapshot from this repository, reruns quality checks and refits the four selected classifiers. It uses saved training-fold comparisons, learning curves and sensitivity analyses. No API key is needed.
+Open the notebook in Colab and select **Runtime → Run all**. A CPU runtime is sufficient. No API key is needed.
+
+1. **Data collection and understanding** — retrieve the archived candidate and TLS tables, reproduce the domain join and examine coverage.
+2. **Cleaning and preprocessing** — rerun the quality audit, verify the grouped split and inspect the training-only transformations.
+3. **Exploratory analysis and feature engineering** — visualize training coverage and build four feature sets.
+4. **Training and evaluation** — compare five classifiers across four grouped folds per feature set, then evaluate each winner on the holdout.
+5. **Model comparison and final model** — compare test metrics and demonstrate a prediction with the pipeline selected by training-fold ROC AUC.
+
+The notebook uses archived learning curves, permutation importance and sensitivity analyses for additional context. The table below reports the original run.
 
 | Published snapshot | Result |
 | --- | ---: |
