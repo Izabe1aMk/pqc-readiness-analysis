@@ -1,0 +1,14 @@
+{
+  "split_sha256": "7363489d72f0de943835e3e38f0b66eb827b76934cf8ab4693b4a256f5aba2fc",
+  "control_repeats": 3,
+  "estimator": "random_forest",
+  "limitations": [
+    "No held-out data used for fitting or scoring here.",
+    "Stronger metadata is not fully verified; this restriction changes population composition.",
+    "Size controls match row counts approximately using whole groups, not class or sector composition.",
+    "Compare experiments within the same validation subset and fold; compare paired AUC deltas.",
+    "No-www-fallback restriction is outcome-dependent selection; it is not an independent apex-only analysis.",
+    "Apex-specific infrastructure measurements are absent from the integrated CSV. No causal or prospective leakage claim can be established.",
+    "All models are exploratory because original model selection reused these folds."
+  ]
+}

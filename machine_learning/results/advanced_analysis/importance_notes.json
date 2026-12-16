@@ -1,0 +1,11 @@
+{
+  "repeats_per_fold": 10,
+  "split_sha256": "7363489d72f0de943835e3e38f0b66eb827b76934cf8ab4693b4a256f5aba2fc",
+  "limitations": [
+    "Uses selected models and the same training CV folds; exploratory.",
+    "Marginal permutations can create unrealistic combinations and correlated features can mask each other.",
+    "Joint blocks are not additive with individual effects.",
+    "Fold SD is descriptive, not a confidence interval.",
+    "Same-snapshot infrastructure is associational, not causal or prospective."
+  ]
+}

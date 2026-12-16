@@ -1,0 +1,9 @@
+provider,labeled,positive,observed_pqc_rate
+AWS CloudFront,120,120,1.0
+AWS Global Accelerator,21,10,0.47619047619047616
+Akamai,198,190,0.9595959595959596
+Cloudflare,281,278,0.9893238434163701
+Fastly,33,29,0.8787878787878788
+Google,41,32,0.7804878048780488
+Shopify,23,23,1.0
+Unrecognized provider,965,428,0.44352331606217615

@@ -1,0 +1,11 @@
+{
+  "split_sha256": "7363489d72f0de943835e3e38f0b66eb827b76934cf8ab4693b4a256f5aba2fc",
+  "predictions_sha256": "9ba0c8aaf20e20d749aba02332d96df94e23861b675dab80bd354a96b331bcad",
+  "small_group_rule": "n < 20 or either class < 5",
+  "limitations": [
+    "Frozen holdout predictions only; descriptive analysis, no tuning.",
+    "Do not rank sparse subgroups as reliable estimates; missing metrics are undefined.",
+    "Provider unrecognized does not prove absence of a CDN.",
+    "Differences may reflect sample composition, metadata errors or snapshot selection; no causal or fairness claim."
+  ]
+}

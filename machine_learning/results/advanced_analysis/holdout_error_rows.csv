@@ -1,0 +1,379 @@
+official_domain_candidate,group_id,metadata_status,observed_pqc_negotiation,track,probability,prediction,sector,region,country,measurement_edge_provider,measurement_www_fallback_used,outcome
+sbi.co.in,group_00009,UNRESOLVED,0,rank_only,0.7076004489385899,1,Banking and finance,Asia,India,Unrecognized provider,False,FP
+hsl.org.br,group_00030,UNRESOLVED,0,rank_only,0.5103090401402475,1,Healthcare,Latin America,Brazil,Unrecognized provider,False,FP
+canada.ca,group_00036,PARTIAL_REVIEW,0,rank_only,0.8401930012777734,1,Government,North America,Canada,Akamai,True,FP
+sea.com,group_00059,CONFLICT_REVIEW,0,rank_only,0.6252939213684119,1,Technology,Asia,Singapore,Unrecognized provider,False,FP
+enap.cl,group_00101,PARTIAL_REVIEW,0,rank_only,0.6252939213684119,1,Energy,Latin America,Chile,Unrecognized provider,True,FP
+ypf.com,group_00102,PARTIAL_REVIEW,0,rank_only,0.6945689216524852,1,Energy,Latin America,Argentina,Unrecognized provider,False,FP
+usp.br,group_00119,PARTIAL_REVIEW,0,rank_only,0.8231674791865405,1,Education,Latin America,Brazil,Unrecognized provider,False,FP
+uchile.cl,group_00121,PARTIAL_REVIEW,0,rank_only,0.8476280099474546,1,Education,Latin America,Chile,Unrecognized provider,False,FP
+aeropuertosgap.com.mx,group_00169,PROVISIONALLY_CORROBORATED,0,rank_only,0.6252939213684119,1,Transport and logistics,North America,Mexico,Unrecognized provider,False,FP
+jal.com,group_00173,UNRESOLVED,0,rank_only,0.6993813868234127,1,Transport and logistics,Asia,Japan,Akamai,True,FP
+polarisbanklimited.com,group_00186,UNRESOLVED,0,rank_only,0.5636144435764995,1,Banking and finance,Africa and Middle East,Nigeria,Unrecognized provider,False,FP
+co-opbank.co.ke,group_00196,PARTIALLY_VERIFIED,0,rank_only,0.6252939213684119,1,Banking and finance,Africa and Middle East,Kenya,Unrecognized provider,False,FP
+kfcc.co.kr,group_00217,UNRESOLVED,0,rank_only,0.6252939213684119,1,Banking and finance,Asia,South Korea,Unrecognized provider,False,FP
+eximbankindia.in,group_00219,UNRESOLVED,0,rank_only,0.6252939213684119,1,Banking and finance,Asia,India,Unrecognized provider,False,FP
+tossbank.com,group_00224,UNRESOLVED,0,rank_only,0.7076004489385899,1,Banking and finance,Asia,South Korea,Unrecognized provider,False,FP
+kjbank.com,group_00226,UNRESOLVED,0,rank_only,0.6252939213684119,1,Banking and finance,Asia,South Korea,Unrecognized provider,False,FP
+ibk.co.kr,group_00230,UNRESOLVED,0,rank_only,0.735418900004759,1,Banking and finance,Asia,South Korea,Unrecognized provider,False,FP
+33bank.co.jp,group_00242,UNRESOLVED,0,rank_only,0.5636144435764995,1,Banking and finance,Asia,Japan,Unrecognized provider,True,FP
+cecabank.es,group_00258,PARTIALLY_VERIFIED,0,rank_only,0.6242621673502754,1,Banking and finance,Europe,Spain,Unrecognized provider,False,FP
+evivanlanschot.nl,group_00260,PARTIALLY_VERIFIED,0,rank_only,0.5010759763027486,1,Banking and finance,Europe,Netherlands,Unrecognized provider,False,FP
+bice.cl,group_00302,UNRESOLVED,0,rank_only,0.6252939213684119,1,Banking and finance,Latin America,Chile,Unrecognized provider,False,FP
+ctfs.com,group_00339,UNRESOLVED,0,rank_only,0.685875022835351,1,Banking and finance,North America,Canada,Unrecognized provider,False,FP
+firstbankonline.com,group_00362,PARTIALLY_VERIFIED,0,rank_only,0.6252939213684119,1,Banking and finance,North America,United States,Google,False,FP
+connectonebank.com,group_00377,PARTIALLY_VERIFIED,1,rank_only,0.45647723122002926,0,Banking and finance,North America,United States,Unrecognized provider,False,FN
+southside.com,group_00380,PARTIALLY_VERIFIED,0,rank_only,0.5636144435764995,1,Banking and finance,North America,United States,Unrecognized provider,False,FP
+tangaza.ac.ke,group_00390,PARTIALLY_VERIFIED,0,rank_only,0.5093475520209948,1,Education,Africa and Middle East,Kenya,Unrecognized provider,False,FP
+dou.edu.ng,group_00396,UNRESOLVED,0,rank_only,0.6671776833316253,1,Education,Africa and Middle East,Nigeria,Unrecognized provider,False,FP
+tukenya.ac.ke,group_00403,PARTIALLY_VERIFIED,0,rank_only,0.6252939213684119,1,Education,Africa and Middle East,Kenya,Unrecognized provider,False,FP
+aiu.ac.ke,group_00414,PARTIALLY_VERIFIED,0,rank_only,0.5636144435764995,1,Education,Africa and Middle East,Kenya,Unrecognized provider,False,FP
+ksu.ac.ke,group_00419,UNRESOLVED,0,rank_only,0.7605633305815163,1,Education,Africa and Middle East,Kenya,Unrecognized provider,False,FP
+kabianga.ac.ke,group_00422,UNRESOLVED,0,rank_only,0.6252939213684119,1,Education,Africa and Middle East,Kenya,Unrecognized provider,False,FP
+ut.ac.kr,group_00439,UNRESOLVED,0,rank_only,0.6252939213684119,1,Education,Asia,South Korea,Unrecognized provider,False,FP
+hirokoku-u.ac.jp,group_00454,UNRESOLVED,0,rank_only,0.5636144435764995,1,Education,Asia,Japan,Unrecognized provider,True,FP
+ks.ac.kr,group_00459,UNRESOLVED,0,rank_only,0.6252939213684119,1,Education,Asia,South Korea,Unrecognized provider,False,FP
+suwon.ac.kr,group_00471,UNRESOLVED,0,rank_only,0.6333191405462254,1,Education,Asia,South Korea,Unrecognized provider,False,FP
+zhdk.ch,group_00504,UNRESOLVED,0,rank_only,0.7174035470213869,1,Education,Europe,Switzerland,Unrecognized provider,False,FP
+uzh.ch,group_00509,UNRESOLVED,0,rank_only,0.8231674791865405,1,Education,Europe,Switzerland,Unrecognized provider,False,FP
+strath.ac.uk,group_00516,UNRESOLVED,0,rank_only,0.7305841809457015,1,Education,Europe,United Kingdom,Unrecognized provider,True,FP
+brighton.ac.uk,group_00517,PARTIALLY_VERIFIED,0,rank_only,0.7174035470213869,1,Education,Europe,United Kingdom,Unrecognized provider,False,FP
+policia.edu.co,group_00525,UNRESOLVED,0,rank_only,0.643080090266182,1,Education,Latin America,Colombia,Unrecognized provider,False,FP
+udi.edu.co,group_00528,UNRESOLVED,0,rank_only,0.5989510111261658,1,Education,Latin America,Colombia,Unrecognized provider,True,FP
+uan.edu.co,group_00540,PARTIALLY_VERIFIED,0,rank_only,0.6252939213684119,1,Education,Latin America,Colombia,Unrecognized provider,False,FP
+unifal-mg.edu.br,group_00553,UNRESOLVED,0,rank_only,0.6252939213684119,1,Education,Latin America,Brazil,Unrecognized provider,False,FP
+unimes.br,group_00560,UNRESOLVED,0,rank_only,0.5093475520209948,1,Education,Latin America,Brazil,Unrecognized provider,False,FP
+lambtoncollege.ca,group_00577,PARTIALLY_VERIFIED,0,rank_only,0.5636144435764995,1,Education,North America,Canada,Unrecognized provider,False,FP
+mta.ca,group_00590,PARTIALLY_VERIFIED,0,rank_only,0.6346446446724265,1,Education,North America,Canada,Unrecognized provider,False,FP
+ewz.ch,group_00631,PARTIALLY_VERIFIED,0,rank_only,0.5636144435764995,1,Energy,Europe,Switzerland,Unrecognized provider,False,FP
+as24.com,group_00642,PARTIALLY_VERIFIED,0,rank_only,0.5919708903396007,1,Energy,Europe,France,Unrecognized provider,False,FP
+hydro.mb.ca,group_00673,PARTIALLY_VERIFIED,0,rank_only,0.6333191405462254,1,Energy,North America,Canada,Unrecognized provider,False,FP
+psi.org.et,group_00716,UNRESOLVED,0,rank_only,0.5636144435764995,1,Government,Africa and Middle East,Ethiopia,Unrecognized provider,False,FP
+sahra.org.za,group_00720,PARTIALLY_VERIFIED,0,rank_only,0.5093475520209948,1,Government,Africa and Middle East,South Africa,Unrecognized provider,False,FP
+nrf.ac.za,group_00728,PARTIALLY_VERIFIED,0,rank_only,0.6252939213684119,1,Government,Africa and Middle East,South Africa,Unrecognized provider,True,FP
+westerncape.gov.za,group_00732,UNRESOLVED,0,rank_only,0.685875022835351,1,Government,Africa and Middle East,South Africa,Unrecognized provider,False,FP
+rta.ae,group_00736,UNRESOLVED,0,rank_only,0.828735961441315,1,Government,Africa and Middle East,United Arab Emirates,Unrecognized provider,False,FP
+nparks.gov.sg,group_00759,UNRESOLVED,0,rank_only,0.6945689216524852,1,Government,Asia,Singapore,Unrecognized provider,False,FP
+cda.gov.sg,group_00771,PARTIALLY_VERIFIED,1,rank_only,0.43574543879288524,0,Government,Asia,Singapore,Unrecognized provider,False,FN
+kuksiwon.or.kr,group_00776,UNRESOLVED,0,rank_only,0.7605633305815163,1,Government,Asia,South Korea,Unrecognized provider,False,FP
+kice.re.kr,group_00783,UNRESOLVED,0,rank_only,0.5534671938165314,1,Government,Asia,South Korea,Unrecognized provider,False,FP
+naltec.go.jp,group_00788,UNRESOLVED,0,rank_only,0.6346446446724265,1,Government,Asia,Japan,Unrecognized provider,True,FP
+npb.go.jp,group_00791,UNRESOLVED,0,rank_only,0.6252939213684119,1,Government,Asia,Japan,Unrecognized provider,True,FP
+naturalis.nl,group_00809,PARTIALLY_VERIFIED,0,rank_only,0.735418900004759,1,Government,Europe,Netherlands,Unrecognized provider,False,FP
+isciii.es,group_00812,UNRESOLVED,0,rank_only,0.7548292963323701,1,Government,Europe,Spain,Unrecognized provider,False,FP
+nro.nl,group_00813,UNRESOLVED,0,rank_only,0.7605633305815163,1,Government,Europe,Netherlands,Unrecognized provider,False,FP
+sergas.es,group_00816,UNRESOLVED,0,rank_only,0.7174035470213869,1,Government,Europe,Spain,Unrecognized provider,False,FP
+jus.gob.ar,group_00844,UNRESOLVED,0,rank_only,0.6252939213684119,1,Government,Latin America,Argentina,Unrecognized provider,False,FP
+rionegro.gov.ar,group_00853,UNRESOLVED,0,rank_only,0.735418900004759,1,Government,Latin America,Argentina,Unrecognized provider,False,FP
+conicet.gov.ar,group_00857,UNRESOLVED,0,rank_only,0.7548292963323701,1,Government,Latin America,Argentina,Unrecognized provider,False,FP
+defensoria.gov.co,group_00859,UNRESOLVED,0,rank_only,0.6252939213684119,1,Government,Latin America,Colombia,Unrecognized provider,False,FP
+santafe.gob.ar,group_00861,UNRESOLVED,0,rank_only,0.7548292963323701,1,Government,Latin America,Argentina,Unrecognized provider,False,FP
+anh.gov.co,group_00871,UNRESOLVED,0,rank_only,0.5636144435764995,1,Government,Latin America,Colombia,Unrecognized provider,False,FP
+mds.gov.br,group_00879,UNRESOLVED,0,rank_only,0.6435468438169359,1,Government,Latin America,Brazil,Unrecognized provider,False,FP
+dnp.gov.co,group_00882,UNRESOLVED,0,rank_only,0.7135140748870898,1,Government,Latin America,Colombia,Unrecognized provider,False,FP
+usbr.gov,group_00895,UNRESOLVED,0,rank_only,0.828735961441315,1,Government,North America,United States,Unrecognized provider,False,FP
+aau.edu.et,group_00915,UNRESOLVED,0,rank_only,0.6993813868234127,1,Healthcare,Africa and Middle East,Ethiopia,Unrecognized provider,False,FP
+kznhealth.gov.za,group_00922,UNRESOLVED,0,rank_only,0.6252939213684119,1,Healthcare,Africa and Middle East,South Africa,Unrecognized provider,True,FP
+aefutha.gov.ng,group_00928,UNRESOLVED,1,rank_only,0.43574543879288524,0,Healthcare,Africa and Middle East,Nigeria,Unrecognized provider,False,FN
+kailashhealthcare.com,group_00931,PARTIALLY_VERIFIED,0,rank_only,0.5093475520209948,1,Healthcare,Asia,India,Unrecognized provider,False,FP
+kcomwel.or.kr,group_00941,UNRESOLVED,0,rank_only,0.7605633305815163,1,Healthcare,Asia,South Korea,Unrecognized provider,False,FP
+surreyandsussex.nhs.uk,group_00948,PARTIALLY_VERIFIED,0,rank_only,0.7605633305815163,1,Healthcare,Europe,United Kingdom,Unrecognized provider,False,FP
+flevoziekenhuis.nl,group_00970,PARTIALLY_VERIFIED,0,rank_only,0.7605633305815163,1,Healthcare,Europe,Netherlands,Cloudflare,False,FP
+buckshealthcare.nhs.uk,group_00986,PARTIALLY_VERIFIED,1,rank_only,0.45647723122002926,0,Healthcare,Europe,United Kingdom,Unrecognized provider,False,FN
+hospitalsoterodelrio.cl,group_00990,UNRESOLVED,0,rank_only,0.5703846390448389,1,Healthcare,Latin America,Chile,Unrecognized provider,False,FP
+cemic.edu.ar,group_01002,UNRESOLVED,0,rank_only,0.5093475520209948,1,Healthcare,Latin America,Argentina,Unrecognized provider,False,FP
+italianolaplata.org.ar,group_01004,UNRESOLVED,0,rank_only,0.7605633305815163,1,Healthcare,Latin America,Argentina,Unrecognized provider,False,FP
+gba.gob.ar,group_01007,UNRESOLVED,0,rank_only,0.7174035470213869,1,Healthcare,Latin America,Argentina,Unrecognized provider,False,FP
+ebserh.gov.br,group_01010,UNRESOLVED,0,rank_only,0.685875022835351,1,Healthcare,Latin America,Brazil,Unrecognized provider,False,FP
+sisptandil.gob.ar,group_01028,UNRESOLVED,0,rank_only,0.6242621673502754,1,Healthcare,Latin America,Argentina,Unrecognized provider,True,FP
+chusj.org,group_01035,UNRESOLVED,0,rank_only,0.6252939213684119,1,Healthcare,North America,Canada,Unrecognized provider,False,FP
+rqhealth.ca,group_01038,UNRESOLVED,0,rank_only,0.5010759763027486,1,Healthcare,North America,Canada,Unrecognized provider,False,FP
+santemonteregie.qc.ca,group_01040,UNRESOLVED,1,rank_only,0.45647723122002926,0,Healthcare,North America,Canada,Cloudflare,True,FN
+inspirahealthnetwork.org,group_01056,PARTIALLY_VERIFIED,0,rank_only,0.6252939213684119,1,Healthcare,North America,United States,Unrecognized provider,False,FP
+parkview.com,group_01070,UNRESOLVED,0,rank_only,0.6346446446724265,1,Healthcare,North America,United States,Unrecognized provider,False,FP
+reassure.co.uk,group_01129,UNRESOLVED,0,rank_only,0.5636144435764995,1,Insurance,Europe,United Kingdom,AWS Global Accelerator,False,FP
+continentale.de,group_01130,UNRESOLVED,0,rank_only,0.6252939213684119,1,Insurance,Europe,Germany,Unrecognized provider,False,FP
+athora.nl,group_01138,PARTIALLY_VERIFIED,0,rank_only,0.5636144435764995,1,Insurance,Europe,Netherlands,Unrecognized provider,False,FP
+highmark.com,group_01155,UNRESOLVED,0,rank_only,0.6346446446724265,1,Insurance,North America,United States,Unrecognized provider,False,FP
+bannerlife.com,group_01174,UNRESOLVED,0,rank_only,0.6252939213684119,1,Insurance,North America,United States,Unrecognized provider,False,FP
+confie.com,group_01184,PARTIALLY_VERIFIED,0,rank_only,0.7605633305815163,1,Insurance,North America,United States,AWS Global Accelerator,False,FP
+globaldesi.in,group_01210,PARTIALLY_VERIFIED,0,rank_only,0.5093475520209948,1,Retail and e-commerce,Asia,India,Cloudflare,True,FP
+itohkyuemon.co.jp,group_01237,UNRESOLVED,0,rank_only,0.5674769531030186,1,Retail and e-commerce,Asia,Japan,Unrecognized provider,False,FP
+olympic-corp.co.jp,group_01247,UNRESOLVED,0,rank_only,0.5636144435764995,1,Retail and e-commerce,Asia,Japan,Unrecognized provider,False,FP
+bodyminute.com,group_01280,UNRESOLVED,0,rank_only,0.5636144435764995,1,Retail and e-commerce,Europe,France,Unrecognized provider,False,FP
+extra-leker.no,group_01283,UNRESOLVED,0,rank_only,0.6252939213684119,1,Retail and e-commerce,Europe,Norway,Unrecognized provider,False,FP
+sodiedoces.com.br,group_01306,PARTIALLY_VERIFIED,0,rank_only,0.5534671938165314,1,Retail and e-commerce,Latin America,Brazil,Unrecognized provider,False,FP
+megatone.net,group_01320,PARTIALLY_VERIFIED,0,rank_only,0.6252939213684119,1,Retail and e-commerce,Latin America,Argentina,Unrecognized provider,False,FP
+archambault.ca,group_01371,UNRESOLVED,0,rank_only,0.6252939213684119,1,Retail and e-commerce,North America,Canada,Unrecognized provider,False,FP
+hrengage.ai,group_01381,PARTIALLY_VERIFIED,1,rank_only,0.43574543879288524,0,Technology,Asia,India,Cloudflare,False,FN
+kdksoftware.com,group_01382,UNRESOLVED,0,rank_only,0.6346446446724265,1,Technology,Asia,India,Unrecognized provider,False,FP
+mobilefence.com,group_01389,PARTIALLY_VERIFIED,0,rank_only,0.5093475520209948,1,Technology,Asia,South Korea,Unrecognized provider,False,FP
+smartvel.com,group_01403,PARTIALLY_VERIFIED,0,rank_only,0.6252939213684119,1,Technology,Europe,Spain,Unrecognized provider,False,FP
+afas.nl,group_01416,PARTIALLY_VERIFIED,0,rank_only,0.6252939213684119,1,Technology,Europe,Netherlands,Unrecognized provider,False,FP
+pope.tech,group_01457,PARTIALLY_VERIFIED,0,rank_only,0.6252939213684119,1,Technology,North America,United States,Unrecognized provider,False,FP
+myvi.in,group_01475,PARTIALLY_VERIFIED,0,rank_only,0.7548292963323701,1,Telecommunications,Asia,India,Unrecognized provider,False,FP
+sunrise.ch,group_01483,PARTIALLY_VERIFIED,0,rank_only,0.7305841809457015,1,Telecommunications,Europe,Switzerland,Unrecognized provider,False,FP
+o2online.es,group_01518,UNRESOLVED,0,rank_only,0.5612667034086313,1,Telecommunications,Europe,Spain,Unrecognized provider,False,FP
+fly91.in,group_01597,PARTIALLY_VERIFIED,0,rank_only,0.5093475520209948,1,Transport and logistics,Asia,India,Unrecognized provider,False,FP
+jal.co.jp,group_00173,UNRESOLVED,0,rank_only,0.8231674791865405,1,Transport and logistics,Asia,Japan,Unrecognized provider,False,FP
+tokiair.com,group_01610,UNRESOLVED,0,rank_only,0.5636144435764995,1,Transport and logistics,Asia,Japan,Unrecognized provider,False,FP
+caymanairways.com,group_01646,PARTIALLY_VERIFIED,0,rank_only,0.6252939213684119,1,Transport and logistics,Europe,United Kingdom,Unrecognized provider,False,FP
+cargojet.com,group_01662,PARTIALLY_VERIFIED,0,rank_only,0.5093475520209948,1,Transport and logistics,North America,Canada,Unrecognized provider,False,FP
+sbi.co.in,group_00009,UNRESOLVED,0,organization,0.7665157402985601,1,Banking and finance,Asia,India,Unrecognized provider,False,FP
+hsl.org.br,group_00030,UNRESOLVED,0,organization,0.5357685119745129,1,Healthcare,Latin America,Brazil,Unrecognized provider,False,FP
+canada.ca,group_00036,PARTIAL_REVIEW,0,organization,0.6775479753083373,1,Government,North America,Canada,Akamai,True,FP
+sea.com,group_00059,CONFLICT_REVIEW,0,organization,0.7970898620488834,1,Technology,Asia,Singapore,Unrecognized provider,False,FP
+sktelecom.com,group_00079,PARTIAL_REVIEW,1,organization,0.4975029795942544,0,Telecommunications,Asia,South Korea,Unrecognized provider,True,FN
+enap.cl,group_00101,PARTIAL_REVIEW,0,organization,0.7000188340577589,1,Energy,Latin America,Chile,Unrecognized provider,True,FP
+ypf.com,group_00102,PARTIAL_REVIEW,0,organization,0.7488291633954225,1,Energy,Latin America,Argentina,Unrecognized provider,False,FP
+sorbonne-universite.fr,group_00112,PARTIAL_REVIEW,1,organization,0.49271754849710614,0,Education,Europe,France,Fastly,False,FN
+usp.br,group_00119,PARTIAL_REVIEW,0,organization,0.6796072553903645,1,Education,Latin America,Brazil,Unrecognized provider,False,FP
+uchile.cl,group_00121,PARTIAL_REVIEW,0,organization,0.5997326310048002,1,Education,Latin America,Chile,Unrecognized provider,False,FP
+aeropuertosgap.com.mx,group_00169,PROVISIONALLY_CORROBORATED,0,organization,0.7040235293200113,1,Transport and logistics,North America,Mexico,Unrecognized provider,False,FP
+jal.com,group_00173,UNRESOLVED,0,organization,0.7665157402985601,1,Transport and logistics,Asia,Japan,Akamai,True,FP
+polarisbanklimited.com,group_00186,UNRESOLVED,0,organization,0.669910475843539,1,Banking and finance,Africa and Middle East,Nigeria,Unrecognized provider,False,FP
+co-opbank.co.ke,group_00196,PARTIALLY_VERIFIED,0,organization,0.6879814730047821,1,Banking and finance,Africa and Middle East,Kenya,Unrecognized provider,False,FP
+eximbankindia.in,group_00219,UNRESOLVED,0,organization,0.7000188340577589,1,Banking and finance,Asia,India,Unrecognized provider,False,FP
+33bank.co.jp,group_00242,UNRESOLVED,0,organization,0.675014747283351,1,Banking and finance,Asia,Japan,Unrecognized provider,True,FP
+cecabank.es,group_00258,PARTIALLY_VERIFIED,0,organization,0.7000188340577589,1,Banking and finance,Europe,Spain,Unrecognized provider,False,FP
+evivanlanschot.nl,group_00260,PARTIALLY_VERIFIED,0,organization,0.675014747283351,1,Banking and finance,Europe,Netherlands,Unrecognized provider,False,FP
+bice.cl,group_00302,UNRESOLVED,0,organization,0.7000188340577589,1,Banking and finance,Latin America,Chile,Unrecognized provider,False,FP
+ctfs.com,group_00339,UNRESOLVED,0,organization,0.7040235293200113,1,Banking and finance,North America,Canada,Unrecognized provider,False,FP
+firstbankonline.com,group_00362,PARTIALLY_VERIFIED,0,organization,0.7300414322701428,1,Banking and finance,North America,United States,Google,False,FP
+southside.com,group_00380,PARTIALLY_VERIFIED,0,organization,0.6974775962212507,1,Banking and finance,North America,United States,Unrecognized provider,False,FP
+miva.university,group_00385,UNRESOLVED,1,organization,0.42612825971032836,0,Education,Africa and Middle East,Nigeria,Unrecognized provider,False,FN
+pu.ac.ke,group_00398,PARTIALLY_VERIFIED,1,organization,0.4287601252510827,0,Education,Africa and Middle East,Kenya,Unrecognized provider,False,FN
+uniniger.edu.ng,group_00405,UNRESOLVED,1,organization,0.48521181316743495,0,Education,Africa and Middle East,Nigeria,Unrecognized provider,False,FN
+emu.ee,group_00474,UNRESOLVED,1,organization,0.4426970290615858,0,Education,Europe,Estonia,Cloudflare,False,FN
+uef.fi,group_00479,UNRESOLVED,1,organization,0.4356465493288125,0,Education,Europe,Finland,Cloudflare,False,FN
+lesroches.edu,group_00499,PARTIALLY_VERIFIED,1,organization,0.4426970290615858,0,Education,Europe,Switzerland,AWS CloudFront,False,FN
+uia.no,group_00502,UNRESOLVED,1,organization,0.4426970290615858,0,Education,Europe,Norway,Unrecognized provider,False,FN
+uzh.ch,group_00509,UNRESOLVED,0,organization,0.6796072553903645,1,Education,Europe,Switzerland,Unrecognized provider,False,FP
+usi.ch,group_00511,UNRESOLVED,1,organization,0.4356465493288125,0,Education,Europe,Switzerland,Cloudflare,True,FN
+fhgr.ch,group_00515,UNRESOLVED,1,organization,0.4426970290615858,0,Education,Europe,Switzerland,Unrecognized provider,False,FN
+strath.ac.uk,group_00516,UNRESOLVED,0,organization,0.6115666902637676,1,Education,Europe,United Kingdom,Unrecognized provider,True,FP
+brighton.ac.uk,group_00517,PARTIALLY_VERIFIED,0,organization,0.555812660913576,1,Education,Europe,United Kingdom,Unrecognized provider,False,FP
+unimontes.br,group_00537,UNRESOLVED,1,organization,0.4426970290615858,0,Education,Latin America,Brazil,Unrecognized provider,False,FN
+unbosque.edu.co,group_00547,UNRESOLVED,1,organization,0.4426970290615858,0,Education,Latin America,Colombia,Akamai,True,FN
+cbu.ca,group_00563,PARTIALLY_VERIFIED,1,organization,0.44742527637503093,0,Education,North America,Canada,Unrecognized provider,False,FN
+ocadu.ca,group_00576,PARTIALLY_VERIFIED,1,organization,0.44742527637503093,0,Education,North America,Canada,Unrecognized provider,False,FN
+selkirk.ca,group_00586,PARTIALLY_VERIFIED,1,organization,0.44742527637503093,0,Education,North America,Canada,Unrecognized provider,False,FN
+ewz.ch,group_00631,PARTIALLY_VERIFIED,0,organization,0.675014747283351,1,Energy,Europe,Switzerland,Unrecognized provider,False,FP
+as24.com,group_00642,PARTIALLY_VERIFIED,0,organization,0.675014747283351,1,Energy,Europe,France,Unrecognized provider,False,FP
+energis.de,group_00646,UNRESOLVED,0,organization,0.675014747283351,1,Energy,Europe,Germany,Unrecognized provider,False,FP
+hydro.mb.ca,group_00673,PARTIALLY_VERIFIED,0,organization,0.7040235293200113,1,Energy,North America,Canada,Unrecognized provider,False,FP
+psi.org.et,group_00716,UNRESOLVED,0,organization,0.5117132186490656,1,Government,Africa and Middle East,Ethiopia,Unrecognized provider,False,FP
+sahra.org.za,group_00720,PARTIALLY_VERIFIED,0,organization,0.5117132186490656,1,Government,Africa and Middle East,South Africa,Unrecognized provider,False,FP
+dm.gov.ae,group_00727,UNRESOLVED,1,organization,0.49982159133186893,0,Government,Africa and Middle East,United Arab Emirates,Unrecognized provider,True,FN
+nrf.ac.za,group_00728,PARTIALLY_VERIFIED,0,organization,0.5407330935431995,1,Government,Africa and Middle East,South Africa,Unrecognized provider,True,FP
+westerncape.gov.za,group_00732,UNRESOLVED,0,organization,0.5407330935431995,1,Government,Africa and Middle East,South Africa,Unrecognized provider,False,FP
+rta.ae,group_00736,UNRESOLVED,0,organization,0.5849310104744866,1,Government,Africa and Middle East,United Arab Emirates,Unrecognized provider,False,FP
+ksg.ac.ke,group_00749,PARTIALLY_VERIFIED,0,organization,0.5626301552303872,1,Government,Africa and Middle East,Kenya,Unrecognized provider,False,FP
+nparks.gov.sg,group_00759,UNRESOLVED,0,organization,0.8445437137969152,1,Government,Asia,Singapore,Unrecognized provider,False,FP
+naltec.go.jp,group_00788,UNRESOLVED,0,organization,0.5464825957708545,1,Government,Asia,Japan,Unrecognized provider,True,FP
+npb.go.jp,group_00791,UNRESOLVED,0,organization,0.5464825957708545,1,Government,Asia,Japan,Unrecognized provider,True,FP
+naturalis.nl,group_00809,PARTIALLY_VERIFIED,0,organization,0.6289749464060052,1,Government,Europe,Netherlands,Unrecognized provider,False,FP
+isciii.es,group_00812,UNRESOLVED,0,organization,0.6140989649947601,1,Government,Europe,Spain,Unrecognized provider,False,FP
+nro.nl,group_00813,UNRESOLVED,0,organization,0.576526785599108,1,Government,Europe,Netherlands,Unrecognized provider,False,FP
+sergas.es,group_00816,UNRESOLVED,0,organization,0.6222768125208705,1,Government,Europe,Spain,Unrecognized provider,False,FP
+jus.gob.ar,group_00844,UNRESOLVED,0,organization,0.5225112174705022,1,Government,Latin America,Argentina,Unrecognized provider,False,FP
+rionegro.gov.ar,group_00853,UNRESOLVED,0,organization,0.6062219639145185,1,Government,Latin America,Argentina,Unrecognized provider,False,FP
+conicet.gov.ar,group_00857,UNRESOLVED,0,organization,0.6067970709291473,1,Government,Latin America,Argentina,Unrecognized provider,False,FP
+defensoria.gov.co,group_00859,UNRESOLVED,0,organization,0.5464825957708545,1,Government,Latin America,Colombia,Unrecognized provider,False,FP
+santafe.gob.ar,group_00861,UNRESOLVED,0,organization,0.6067970709291473,1,Government,Latin America,Argentina,Unrecognized provider,False,FP
+anh.gov.co,group_00871,UNRESOLVED,0,organization,0.5175018465039556,1,Government,Latin America,Colombia,Unrecognized provider,False,FP
+mds.gov.br,group_00879,UNRESOLVED,0,organization,0.6289749464060052,1,Government,Latin America,Brazil,Unrecognized provider,False,FP
+dnp.gov.co,group_00882,UNRESOLVED,0,organization,0.6289749464060052,1,Government,Latin America,Colombia,Unrecognized provider,False,FP
+usbr.gov,group_00895,UNRESOLVED,0,organization,0.6632199992511166,1,Government,North America,United States,Unrecognized provider,False,FP
+aau.edu.et,group_00915,UNRESOLVED,0,organization,0.6405909942555951,1,Healthcare,Africa and Middle East,Ethiopia,Unrecognized provider,False,FP
+kznhealth.gov.za,group_00922,UNRESOLVED,0,organization,0.5588699642039201,1,Healthcare,Africa and Middle East,South Africa,Unrecognized provider,True,FP
+kailashhealthcare.com,group_00931,PARTIALLY_VERIFIED,0,organization,0.5165741669645927,1,Healthcare,Asia,India,Unrecognized provider,False,FP
+surreyandsussex.nhs.uk,group_00948,PARTIALLY_VERIFIED,0,organization,0.5964532426839769,1,Healthcare,Europe,United Kingdom,Unrecognized provider,False,FP
+flevoziekenhuis.nl,group_00970,PARTIALLY_VERIFIED,0,organization,0.5943106396123431,1,Healthcare,Europe,Netherlands,Cloudflare,False,FP
+hospitalsoterodelrio.cl,group_00990,UNRESOLVED,0,organization,0.5559239685932469,1,Healthcare,Latin America,Chile,Unrecognized provider,False,FP
+cemic.edu.ar,group_01002,UNRESOLVED,0,organization,0.511736801988501,1,Healthcare,Latin America,Argentina,Unrecognized provider,False,FP
+italianolaplata.org.ar,group_01004,UNRESOLVED,0,organization,0.5708821904410695,1,Healthcare,Latin America,Argentina,Unrecognized provider,False,FP
+gba.gob.ar,group_01007,UNRESOLVED,0,organization,0.6322309771212405,1,Healthcare,Latin America,Argentina,Unrecognized provider,False,FP
+ebserh.gov.br,group_01010,UNRESOLVED,0,organization,0.5645752475990609,1,Healthcare,Latin America,Brazil,Unrecognized provider,False,FP
+sisptandil.gob.ar,group_01028,UNRESOLVED,0,organization,0.5407565331656015,1,Healthcare,Latin America,Argentina,Unrecognized provider,True,FP
+chusj.org,group_01035,UNRESOLVED,0,organization,0.569275529881818,1,Healthcare,North America,Canada,Unrecognized provider,False,FP
+rqhealth.ca,group_01038,UNRESOLVED,0,organization,0.5405266829488994,1,Healthcare,North America,Canada,Unrecognized provider,False,FP
+inspirahealthnetwork.org,group_01056,PARTIALLY_VERIFIED,0,organization,0.6004155637401802,1,Healthcare,North America,United States,Unrecognized provider,False,FP
+parkview.com,group_01070,UNRESOLVED,0,organization,0.6004155637401802,1,Healthcare,North America,United States,Unrecognized provider,False,FP
+reassure.co.uk,group_01129,UNRESOLVED,0,organization,0.6725051355221375,1,Insurance,Europe,United Kingdom,AWS Global Accelerator,False,FP
+continentale.de,group_01130,UNRESOLVED,0,organization,0.7000188340577589,1,Insurance,Europe,Germany,Unrecognized provider,False,FP
+athora.nl,group_01138,PARTIALLY_VERIFIED,0,organization,0.675014747283351,1,Insurance,Europe,Netherlands,Unrecognized provider,False,FP
+highmark.com,group_01155,UNRESOLVED,0,organization,0.7300414322701428,1,Insurance,North America,United States,Unrecognized provider,False,FP
+bannerlife.com,group_01174,UNRESOLVED,0,organization,0.7300414322701428,1,Insurance,North America,United States,Unrecognized provider,False,FP
+confie.com,group_01184,PARTIALLY_VERIFIED,0,organization,0.7453209097521335,1,Insurance,North America,United States,AWS Global Accelerator,False,FP
+globaldesi.in,group_01210,PARTIALLY_VERIFIED,0,organization,0.7182834794930165,1,Retail and e-commerce,Asia,India,Cloudflare,True,FP
+lottedfs.com,group_01220,UNRESOLVED,1,organization,0.3402733268184389,0,Retail and e-commerce,Asia,South Korea,AWS CloudFront,True,FN
+itohkyuemon.co.jp,group_01237,UNRESOLVED,0,organization,0.7182834794930165,1,Retail and e-commerce,Asia,Japan,Unrecognized provider,False,FP
+olympic-corp.co.jp,group_01247,UNRESOLVED,0,organization,0.7182834794930165,1,Retail and e-commerce,Asia,Japan,Unrecognized provider,False,FP
+bodyminute.com,group_01280,UNRESOLVED,0,organization,0.7550574459417533,1,Retail and e-commerce,Europe,France,Unrecognized provider,False,FP
+extra-leker.no,group_01283,UNRESOLVED,0,organization,0.7759472348012241,1,Retail and e-commerce,Europe,Norway,Unrecognized provider,False,FP
+sodiedoces.com.br,group_01306,PARTIALLY_VERIFIED,0,organization,0.7550574459417533,1,Retail and e-commerce,Latin America,Brazil,Unrecognized provider,False,FP
+megatone.net,group_01320,PARTIALLY_VERIFIED,0,organization,0.7587502392763305,1,Retail and e-commerce,Latin America,Argentina,Unrecognized provider,False,FP
+archambault.ca,group_01371,UNRESOLVED,0,organization,0.7792579349832004,1,Retail and e-commerce,North America,Canada,Unrecognized provider,False,FP
+kdksoftware.com,group_01382,UNRESOLVED,0,organization,0.7000188340577589,1,Technology,Asia,India,Unrecognized provider,False,FP
+smartvel.com,group_01403,PARTIALLY_VERIFIED,0,organization,0.7000188340577589,1,Technology,Europe,Spain,Unrecognized provider,False,FP
+afas.nl,group_01416,PARTIALLY_VERIFIED,0,organization,0.7000188340577589,1,Technology,Europe,Netherlands,Unrecognized provider,False,FP
+pope.tech,group_01457,PARTIALLY_VERIFIED,0,organization,0.7300414322701428,1,Technology,North America,United States,Unrecognized provider,False,FP
+myvi.in,group_01475,PARTIALLY_VERIFIED,0,organization,0.8108459370028066,1,Telecommunications,Asia,India,Unrecognized provider,False,FP
+sunrise.ch,group_01483,PARTIALLY_VERIFIED,0,organization,0.8108459370028066,1,Telecommunications,Europe,Switzerland,Unrecognized provider,False,FP
+o2online.es,group_01518,UNRESOLVED,0,organization,0.7000188340577589,1,Telecommunications,Europe,Spain,Unrecognized provider,False,FP
+fly91.in,group_01597,PARTIALLY_VERIFIED,0,organization,0.675014747283351,1,Transport and logistics,Asia,India,Unrecognized provider,False,FP
+jal.co.jp,group_00173,UNRESOLVED,0,organization,0.8387107229577494,1,Transport and logistics,Asia,Japan,Unrecognized provider,False,FP
+tokiair.com,group_01610,UNRESOLVED,0,organization,0.675014747283351,1,Transport and logistics,Asia,Japan,Unrecognized provider,False,FP
+caymanairways.com,group_01646,PARTIALLY_VERIFIED,0,organization,0.7909104182642107,1,Transport and logistics,Europe,United Kingdom,Unrecognized provider,False,FP
+cargojet.com,group_01662,PARTIALLY_VERIFIED,0,organization,0.6792002710818381,1,Transport and logistics,North America,Canada,Unrecognized provider,False,FP
+canada.ca,group_00036,PARTIAL_REVIEW,0,infrastructure_association,0.8092669183335752,1,Government,North America,Canada,Akamai,True,FP
+sktelecom.com,group_00079,PARTIAL_REVIEW,1,infrastructure_association,0.2805418683790647,0,Telecommunications,Asia,South Korea,Unrecognized provider,True,FN
+unicamp.br,group_00120,PARTIAL_REVIEW,1,infrastructure_association,0.4740450682595763,0,Education,Latin America,Brazil,Unrecognized provider,False,FN
+cn.ca,group_00168,PARTIAL_REVIEW,1,infrastructure_association,0.3732441805382787,0,Transport and logistics,North America,Canada,Unrecognized provider,False,FN
+jal.com,group_00173,UNRESOLVED,0,infrastructure_association,0.7866560944585607,1,Transport and logistics,Asia,Japan,Akamai,True,FP
+absabank.co.ke,group_00205,PARTIALLY_VERIFIED,1,infrastructure_association,0.3146881861225306,0,Banking and finance,Africa and Middle East,Kenya,Unrecognized provider,False,FN
+ncbagroup.com,group_00210,UNRESOLVED,1,infrastructure_association,0.1747032748186967,0,Banking and finance,Africa and Middle East,Kenya,Unrecognized provider,True,FN
+wizink.es,group_00273,UNRESOLVED,1,infrastructure_association,0.23842214483858765,0,Banking and finance,Europe,Spain,Unrecognized provider,False,FN
+co-operativebank.co.uk,group_00279,PARTIALLY_VERIFIED,1,infrastructure_association,0.20014610891259677,0,Banking and finance,Europe,United Kingdom,Unrecognized provider,True,FN
+arquia.com,group_00280,UNRESOLVED,1,infrastructure_association,0.153035939152325,0,Banking and finance,Europe,Spain,Unrecognized provider,False,FN
+bancolombia.com,group_00297,PARTIALLY_VERIFIED,1,infrastructure_association,0.28771065609100277,0,Banking and finance,Latin America,Colombia,Unrecognized provider,False,FN
+davivienda.com,group_00298,UNRESOLVED,1,infrastructure_association,0.3161806533776548,0,Banking and finance,Latin America,Colombia,Unrecognized provider,False,FN
+brubank.com,group_00301,UNRESOLVED,1,infrastructure_association,0.14327660960454683,0,Banking and finance,Latin America,Argentina,Unrecognized provider,False,FN
+hipotecario.com.ar,group_00325,PARTIALLY_VERIFIED,1,infrastructure_association,0.19106740433663463,0,Banking and finance,Latin America,Argentina,Unrecognized provider,True,FN
+firstbankonline.com,group_00362,PARTIALLY_VERIFIED,0,infrastructure_association,0.5494052280516621,1,Banking and finance,North America,United States,Google,False,FP
+lakecitybank.com,group_00368,PARTIALLY_VERIFIED,1,infrastructure_association,0.35359087437479253,0,Banking and finance,North America,United States,Unrecognized provider,False,FN
+miva.university,group_00385,UNRESOLVED,1,infrastructure_association,0.22917477479695567,0,Education,Africa and Middle East,Nigeria,Unrecognized provider,False,FN
+tangaza.ac.ke,group_00390,PARTIALLY_VERIFIED,0,infrastructure_association,0.5696881722620176,1,Education,Africa and Middle East,Kenya,Unrecognized provider,False,FP
+pu.ac.ke,group_00398,PARTIALLY_VERIFIED,1,infrastructure_association,0.1248488502952324,0,Education,Africa and Middle East,Kenya,Unrecognized provider,False,FN
+tukenya.ac.ke,group_00403,PARTIALLY_VERIFIED,0,infrastructure_association,0.6217068918741913,1,Education,Africa and Middle East,Kenya,Unrecognized provider,False,FP
+aiu.ac.ke,group_00414,PARTIALLY_VERIFIED,0,infrastructure_association,0.5265385283297198,1,Education,Africa and Middle East,Kenya,Unrecognized provider,False,FP
+smu.edu.sg,group_00431,UNRESOLVED,1,infrastructure_association,0.29221551378818533,0,Education,Asia,Singapore,Unrecognized provider,False,FN
+uia.no,group_00502,UNRESOLVED,1,infrastructure_association,0.4556964845956568,0,Education,Europe,Norway,Unrecognized provider,False,FN
+zhdk.ch,group_00504,UNRESOLVED,0,infrastructure_association,0.6114067163128472,1,Education,Europe,Switzerland,Unrecognized provider,False,FP
+strath.ac.uk,group_00516,UNRESOLVED,0,infrastructure_association,0.6606582671414886,1,Education,Europe,United Kingdom,Unrecognized provider,True,FP
+unimontes.br,group_00537,UNRESOLVED,1,infrastructure_association,0.16033760913192385,0,Education,Latin America,Brazil,Unrecognized provider,False,FN
+ocadu.ca,group_00576,PARTIALLY_VERIFIED,1,infrastructure_association,0.33531525640325344,0,Education,North America,Canada,Unrecognized provider,False,FN
+selkirk.ca,group_00586,PARTIALLY_VERIFIED,1,infrastructure_association,0.27911891745719253,0,Education,North America,Canada,Unrecognized provider,False,FN
+depaul.edu,group_00595,PARTIALLY_VERIFIED,1,infrastructure_association,0.4635676465934786,0,Education,North America,United States,Unrecognized provider,False,FN
+okiden.co.jp,group_00611,UNRESOLVED,1,infrastructure_association,0.1906380374424701,0,Energy,Asia,Japan,Unrecognized provider,True,FN
+pref.kanagawa.jp,group_00613,UNRESOLVED,1,infrastructure_association,0.1979881337405484,0,Energy,Asia,Japan,Unrecognized provider,True,FN
+elering.ee,group_00620,PARTIALLY_VERIFIED,1,infrastructure_association,0.2785689722320877,0,Energy,Europe,Estonia,Unrecognized provider,False,FN
+badenova.de,group_00645,PARTIALLY_VERIFIED,1,infrastructure_association,0.2894448235304776,0,Energy,Europe,Germany,Unrecognized provider,False,FN
+dm.gov.ae,group_00727,UNRESOLVED,1,infrastructure_association,0.20981966667055718,0,Government,Africa and Middle East,United Arab Emirates,Unrecognized provider,True,FN
+foreign.gov.bb,group_00746,UNRESOLVED,1,infrastructure_association,0.2824236364656221,0,Government,Africa and Middle East,Nigeria,Unrecognized provider,False,FN
+sps.gov.sg,group_00757,PARTIALLY_VERIFIED,1,infrastructure_association,0.4481905274753986,0,Government,Asia,Singapore,Unrecognized provider,False,FN
+mpa.gov.sg,group_00763,PARTIALLY_VERIFIED,1,infrastructure_association,0.21301030035596824,0,Government,Asia,Singapore,Unrecognized provider,False,FN
+ema.gov.sg,group_00770,UNRESOLVED,1,infrastructure_association,0.18715675811180074,0,Government,Asia,Singapore,Unrecognized provider,False,FN
+barcelonactiva.cat,group_00807,PARTIALLY_VERIFIED,1,infrastructure_association,0.13663033023481577,0,Government,Europe,Spain,Unrecognized provider,False,FN
+diba.cat,group_00808,UNRESOLVED,1,infrastructure_association,0.2892781140901085,0,Government,Europe,Spain,Unrecognized provider,False,FN
+exteriores.gob.es,group_00836,UNRESOLVED,1,infrastructure_association,0.2011110858743521,0,Government,Europe,Spain,Unrecognized provider,False,FN
+tnstateparks.com,group_00910,UNRESOLVED,1,infrastructure_association,0.20716526509973562,0,Government,North America,United States,Unrecognized provider,False,FN
+aefutha.gov.ng,group_00928,UNRESOLVED,1,infrastructure_association,0.2177601212174377,0,Healthcare,Africa and Middle East,Nigeria,Unrecognized provider,False,FN
+erasmusmc.nl,group_00955,UNRESOLVED,1,infrastructure_association,0.4415441036432759,0,Healthcare,Europe,Netherlands,Unrecognized provider,False,FN
+mmc.nl,group_00958,PARTIALLY_VERIFIED,1,infrastructure_association,0.11552481271459879,0,Healthcare,Europe,Netherlands,Unrecognized provider,False,FN
+maasstadziekenhuis.nl,group_00962,PARTIALLY_VERIFIED,1,infrastructure_association,0.22329317963317463,0,Healthcare,Europe,Netherlands,Unrecognized provider,False,FN
+flevoziekenhuis.nl,group_00970,PARTIALLY_VERIFIED,0,infrastructure_association,0.9817597473873123,1,Healthcare,Europe,Netherlands,Cloudflare,False,FP
+buckshealthcare.nhs.uk,group_00986,PARTIALLY_VERIFIED,1,infrastructure_association,0.35359087437479253,0,Healthcare,Europe,United Kingdom,Unrecognized provider,False,FN
+clinicasantamaria.cl,group_00994,UNRESOLVED,1,infrastructure_association,0.12756091530541966,0,Healthcare,Latin America,Chile,Unrecognized provider,True,FN
+ebserh.gov.br,group_01010,UNRESOLVED,0,infrastructure_association,0.6370142354707639,1,Healthcare,Latin America,Brazil,Unrecognized provider,False,FP
+folksam.se,group_01100,PARTIALLY_VERIFIED,1,infrastructure_association,0.1911722865853784,0,Insurance,Europe,Sweden,Unrecognized provider,False,FN
+asisa.es,group_01120,PARTIALLY_VERIFIED,1,infrastructure_association,0.18079747978608346,0,Insurance,Europe,Spain,Unrecognized provider,False,FN
+qualitas.com.mx,group_01142,UNRESOLVED,1,infrastructure_association,0.14428546357254937,0,Insurance,North America,Mexico,Unrecognized provider,True,FN
+wbmi.com,group_01164,UNRESOLVED,1,infrastructure_association,0.1591393167822387,0,Insurance,North America,United States,Unrecognized provider,False,FN
+globaldesi.in,group_01210,PARTIALLY_VERIFIED,0,infrastructure_association,0.8224970447955967,1,Retail and e-commerce,Asia,India,Cloudflare,True,FP
+donki.com,group_01222,UNRESOLVED,1,infrastructure_association,0.2508125415473577,0,Retail and e-commerce,Asia,Japan,Unrecognized provider,False,FN
+itohkyuemon.co.jp,group_01237,UNRESOLVED,0,infrastructure_association,0.5922412598348348,1,Retail and e-commerce,Asia,Japan,Unrecognized provider,False,FP
+bodyminute.com,group_01280,UNRESOLVED,0,infrastructure_association,0.5194236578201123,1,Retail and e-commerce,Europe,France,Unrecognized provider,False,FP
+extra-leker.no,group_01283,UNRESOLVED,0,infrastructure_association,0.5920558920119846,1,Retail and e-commerce,Europe,Norway,Unrecognized provider,False,FP
+sodiedoces.com.br,group_01306,PARTIALLY_VERIFIED,0,infrastructure_association,0.5378029414066375,1,Retail and e-commerce,Latin America,Brazil,Unrecognized provider,False,FP
+kdksoftware.com,group_01382,UNRESOLVED,0,infrastructure_association,0.5896348963409889,1,Technology,Asia,India,Unrecognized provider,False,FP
+bokio.se,group_01395,PARTIALLY_VERIFIED,1,infrastructure_association,0.17679956149874168,0,Technology,Europe,Sweden,Unrecognized provider,False,FN
+mysql.com,group_01396,UNRESOLVED,1,infrastructure_association,0.43995498862152194,0,Technology,Europe,Sweden,Unrecognized provider,False,FN
+afas.nl,group_01416,PARTIALLY_VERIFIED,0,infrastructure_association,0.5756008312681308,1,Technology,Europe,Netherlands,Unrecognized provider,False,FP
+zoppy.com.br,group_01421,PARTIALLY_VERIFIED,1,infrastructure_association,0.44952386080873197,0,Technology,Latin America,Brazil,Unrecognized provider,False,FN
+zabbly.com,group_01447,PARTIALLY_VERIFIED,1,infrastructure_association,0.3146881861225306,0,Technology,North America,Canada,Unrecognized provider,False,FN
+levitate.ai,group_01452,UNRESOLVED,1,infrastructure_association,0.3072096409503799,0,Technology,North America,United States,Unrecognized provider,False,FN
+pope.tech,group_01457,PARTIALLY_VERIFIED,0,infrastructure_association,0.5840532122205118,1,Technology,North America,United States,Unrecognized provider,False,FP
+ee.co.uk,group_01503,UNRESOLVED,1,infrastructure_association,0.39962955423884416,0,Telecommunications,Europe,United Kingdom,Unrecognized provider,False,FN
+veon.com,group_01519,UNRESOLVED,1,infrastructure_association,0.17853782272466856,0,Telecommunications,Europe,Netherlands,Unrecognized provider,True,FN
+sparklight.com,group_01547,UNRESOLVED,1,infrastructure_association,0.1501659178075643,0,Telecommunications,North America,United States,Unrecognized provider,False,FN
+flysafarilink.com,group_01556,UNRESOLVED,1,infrastructure_association,0.17867955396253044,0,Transport and logistics,Africa and Middle East,Kenya,Unrecognized provider,False,FN
+flyvaluejet.com,group_01566,UNRESOLVED,1,infrastructure_association,0.2881589838464896,0,Transport and logistics,Africa and Middle East,Nigeria,Unrecognized provider,False,FN
+continental.com,group_01666,UNRESOLVED,1,infrastructure_association,0.3341571340990858,0,Transport and logistics,North America,United States,Unrecognized provider,True,FN
+mesa-air.com,group_01668,UNRESOLVED,1,infrastructure_association,0.2728760704856923,0,Transport and logistics,North America,United States,Unrecognized provider,False,FN
+canada.ca,group_00036,PARTIAL_REVIEW,0,combined_association,0.8186207664828662,1,Government,North America,Canada,Akamai,True,FP
+digital.go.jp,group_00041,UNRESOLVED,1,combined_association,0.4574076989049252,0,Government,Asia,Japan,Unrecognized provider,False,FN
+sktelecom.com,group_00079,PARTIAL_REVIEW,1,combined_association,0.2370165471340925,0,Telecommunications,Asia,South Korea,Unrecognized provider,True,FN
+airtel.africa,group_00085,UNRESOLVED,1,combined_association,0.4905625580869837,0,Telecommunications,Africa and Middle East,Nigeria,Unrecognized provider,False,FN
+unicamp.br,group_00120,PARTIAL_REVIEW,1,combined_association,0.3739849987644564,0,Education,Latin America,Brazil,Unrecognized provider,False,FN
+cn.ca,group_00168,PARTIAL_REVIEW,1,combined_association,0.492857301673276,0,Transport and logistics,North America,Canada,Unrecognized provider,False,FN
+jal.com,group_00173,UNRESOLVED,0,combined_association,0.7641858286318333,1,Transport and logistics,Asia,Japan,Akamai,True,FP
+absabank.co.ke,group_00205,PARTIALLY_VERIFIED,1,combined_association,0.3586074575229795,0,Banking and finance,Africa and Middle East,Kenya,Unrecognized provider,False,FN
+unionbankng.com,group_00208,UNRESOLVED,1,combined_association,0.48455539855763136,0,Banking and finance,Africa and Middle East,Nigeria,Unrecognized provider,False,FN
+ncbagroup.com,group_00210,UNRESOLVED,1,combined_association,0.2363684563386318,0,Banking and finance,Africa and Middle East,Kenya,Unrecognized provider,True,FN
+wizink.es,group_00273,UNRESOLVED,1,combined_association,0.34177040199226716,0,Banking and finance,Europe,Spain,Unrecognized provider,False,FN
+co-operativebank.co.uk,group_00279,PARTIALLY_VERIFIED,1,combined_association,0.4270124773170067,0,Banking and finance,Europe,United Kingdom,Unrecognized provider,True,FN
+arquia.com,group_00280,UNRESOLVED,1,combined_association,0.2620354876744821,0,Banking and finance,Europe,Spain,Unrecognized provider,False,FN
+vanlanschot.nl,group_00282,UNRESOLVED,1,combined_association,0.49059166210115474,0,Banking and finance,Europe,Netherlands,Unrecognized provider,False,FN
+bancolombia.com,group_00297,PARTIALLY_VERIFIED,1,combined_association,0.34202634491368633,0,Banking and finance,Latin America,Colombia,Unrecognized provider,False,FN
+davivienda.com,group_00298,UNRESOLVED,1,combined_association,0.37777247798541497,0,Banking and finance,Latin America,Colombia,Unrecognized provider,False,FN
+brubank.com,group_00301,UNRESOLVED,1,combined_association,0.18209773882605115,0,Banking and finance,Latin America,Argentina,Unrecognized provider,False,FN
+hipotecario.com.ar,group_00325,PARTIALLY_VERIFIED,1,combined_association,0.2096419908815408,0,Banking and finance,Latin America,Argentina,Unrecognized provider,True,FN
+bancor.com.ar,group_00328,UNRESOLVED,1,combined_association,0.4692052998599645,0,Banking and finance,Latin America,Argentina,Unrecognized provider,True,FN
+firstbankonline.com,group_00362,PARTIALLY_VERIFIED,0,combined_association,0.5946239660594845,1,Banking and finance,North America,United States,Google,False,FP
+miva.university,group_00385,UNRESOLVED,1,combined_association,0.17539575450298225,0,Education,Africa and Middle East,Nigeria,Unrecognized provider,False,FN
+pu.ac.ke,group_00398,PARTIALLY_VERIFIED,1,combined_association,0.09621037302178054,0,Education,Africa and Middle East,Kenya,Unrecognized provider,False,FN
+uniniger.edu.ng,group_00405,UNRESOLVED,1,combined_association,0.3646981965538786,0,Education,Africa and Middle East,Nigeria,Unrecognized provider,False,FN
+smu.edu.sg,group_00431,UNRESOLVED,1,combined_association,0.2382603432036565,0,Education,Asia,Singapore,Unrecognized provider,False,FN
+uia.no,group_00502,UNRESOLVED,1,combined_association,0.427208831794757,0,Education,Europe,Norway,Unrecognized provider,False,FN
+fhgr.ch,group_00515,UNRESOLVED,1,combined_association,0.35989133777566,0,Education,Europe,Switzerland,Unrecognized provider,False,FN
+strath.ac.uk,group_00516,UNRESOLVED,0,combined_association,0.571583682684547,1,Education,Europe,United Kingdom,Unrecognized provider,True,FP
+unimontes.br,group_00537,UNRESOLVED,1,combined_association,0.12478095529085698,0,Education,Latin America,Brazil,Unrecognized provider,False,FN
+ocadu.ca,group_00576,PARTIALLY_VERIFIED,1,combined_association,0.31929570910370014,0,Education,North America,Canada,Unrecognized provider,False,FN
+selkirk.ca,group_00586,PARTIALLY_VERIFIED,1,combined_association,0.3086609844541043,0,Education,North America,Canada,Unrecognized provider,False,FN
+depaul.edu,group_00595,PARTIALLY_VERIFIED,1,combined_association,0.3922598816009002,0,Education,North America,United States,Unrecognized provider,False,FN
+okiden.co.jp,group_00611,UNRESOLVED,1,combined_association,0.29182609562926953,0,Energy,Asia,Japan,Unrecognized provider,True,FN
+pref.kanagawa.jp,group_00613,UNRESOLVED,1,combined_association,0.27839286869144697,0,Energy,Asia,Japan,Unrecognized provider,True,FN
+elering.ee,group_00620,PARTIALLY_VERIFIED,1,combined_association,0.3576747284041143,0,Energy,Europe,Estonia,Unrecognized provider,False,FN
+badenova.de,group_00645,PARTIALLY_VERIFIED,1,combined_association,0.4128560629176467,0,Energy,Europe,Germany,Unrecognized provider,False,FN
+dm.gov.ae,group_00727,UNRESOLVED,1,combined_association,0.16829007495944454,0,Government,Africa and Middle East,United Arab Emirates,Unrecognized provider,True,FN
+wrc.org.za,group_00735,PARTIALLY_VERIFIED,1,combined_association,0.4263239283354279,0,Government,Africa and Middle East,South Africa,Unrecognized provider,False,FN
+foreign.gov.bb,group_00746,UNRESOLVED,1,combined_association,0.23786480052147804,0,Government,Africa and Middle East,Nigeria,Unrecognized provider,False,FN
+mpa.gov.sg,group_00763,PARTIALLY_VERIFIED,1,combined_association,0.2565936343958153,0,Government,Asia,Singapore,Unrecognized provider,False,FN
+ema.gov.sg,group_00770,UNRESOLVED,1,combined_association,0.22124799233778428,0,Government,Asia,Singapore,Unrecognized provider,False,FN
+barcelonactiva.cat,group_00807,PARTIALLY_VERIFIED,1,combined_association,0.1762726069298034,0,Government,Europe,Spain,Unrecognized provider,False,FN
+diba.cat,group_00808,UNRESOLVED,1,combined_association,0.22004238896219916,0,Government,Europe,Spain,Unrecognized provider,False,FN
+exteriores.gob.es,group_00836,UNRESOLVED,1,combined_association,0.17693880884099727,0,Government,Europe,Spain,Unrecognized provider,False,FN
+tnstateparks.com,group_00910,UNRESOLVED,1,combined_association,0.2921313009516011,0,Government,North America,United States,Unrecognized provider,False,FN
+aefutha.gov.ng,group_00928,UNRESOLVED,1,combined_association,0.2146903833006856,0,Healthcare,Africa and Middle East,Nigeria,Unrecognized provider,False,FN
+erasmusmc.nl,group_00955,UNRESOLVED,1,combined_association,0.45973269975084463,0,Healthcare,Europe,Netherlands,Unrecognized provider,False,FN
+mmc.nl,group_00958,PARTIALLY_VERIFIED,1,combined_association,0.13580454640011705,0,Healthcare,Europe,Netherlands,Unrecognized provider,False,FN
+maasstadziekenhuis.nl,group_00962,PARTIALLY_VERIFIED,1,combined_association,0.20414967524540764,0,Healthcare,Europe,Netherlands,Unrecognized provider,False,FN
+flevoziekenhuis.nl,group_00970,PARTIALLY_VERIFIED,0,combined_association,0.9850238242814724,1,Healthcare,Europe,Netherlands,Cloudflare,False,FP
+buckshealthcare.nhs.uk,group_00986,PARTIALLY_VERIFIED,1,combined_association,0.4392837930459723,0,Healthcare,Europe,United Kingdom,Unrecognized provider,False,FN
+clinicasantamaria.cl,group_00994,UNRESOLVED,1,combined_association,0.14789357925498625,0,Healthcare,Latin America,Chile,Unrecognized provider,True,FN
+sg.com.ar,group_00998,UNRESOLVED,1,combined_association,0.38662573666979483,0,Healthcare,Latin America,Argentina,Unrecognized provider,False,FN
+ebserh.gov.br,group_01010,UNRESOLVED,0,combined_association,0.571274417706017,1,Healthcare,Latin America,Brazil,Unrecognized provider,False,FP
+folksam.se,group_01100,PARTIALLY_VERIFIED,1,combined_association,0.29411264328323117,0,Insurance,Europe,Sweden,Unrecognized provider,False,FN
+asisa.es,group_01120,PARTIALLY_VERIFIED,1,combined_association,0.2921039772633464,0,Insurance,Europe,Spain,Unrecognized provider,False,FN
+reassure.co.uk,group_01129,UNRESOLVED,0,combined_association,0.6167591581710985,1,Insurance,Europe,United Kingdom,AWS Global Accelerator,False,FP
+qualitas.com.mx,group_01142,UNRESOLVED,1,combined_association,0.323013776801523,0,Insurance,North America,Mexico,Unrecognized provider,True,FN
+wbmi.com,group_01164,UNRESOLVED,1,combined_association,0.2759646544280877,0,Insurance,North America,United States,Unrecognized provider,False,FN
+globaldesi.in,group_01210,PARTIALLY_VERIFIED,0,combined_association,0.7977575676245346,1,Retail and e-commerce,Asia,India,Cloudflare,True,FP
+donki.com,group_01222,UNRESOLVED,1,combined_association,0.2763229428262756,0,Retail and e-commerce,Asia,Japan,Unrecognized provider,False,FN
+extra-leker.no,group_01283,UNRESOLVED,0,combined_association,0.6075034826528108,1,Retail and e-commerce,Europe,Norway,Unrecognized provider,False,FP
+kdksoftware.com,group_01382,UNRESOLVED,0,combined_association,0.5719638059631098,1,Technology,Asia,India,Unrecognized provider,False,FP
+bokio.se,group_01395,PARTIALLY_VERIFIED,1,combined_association,0.3104291111943146,0,Technology,Europe,Sweden,Unrecognized provider,False,FN
+mysql.com,group_01396,UNRESOLVED,1,combined_association,0.4953631399780694,0,Technology,Europe,Sweden,Unrecognized provider,False,FN
+afas.nl,group_01416,PARTIALLY_VERIFIED,0,combined_association,0.5215356199337233,1,Technology,Europe,Netherlands,Unrecognized provider,False,FP
+zoppy.com.br,group_01421,PARTIALLY_VERIFIED,1,combined_association,0.3789834810104281,0,Technology,Latin America,Brazil,Unrecognized provider,False,FN
+zabbly.com,group_01447,PARTIALLY_VERIFIED,1,combined_association,0.3884278851028964,0,Technology,North America,Canada,Unrecognized provider,False,FN
+levitate.ai,group_01452,UNRESOLVED,1,combined_association,0.47442367255378204,0,Technology,North America,United States,Unrecognized provider,False,FN
+pope.tech,group_01457,PARTIALLY_VERIFIED,0,combined_association,0.7641044444424019,1,Technology,North America,United States,Unrecognized provider,False,FP
+veon.com,group_01519,UNRESOLVED,1,combined_association,0.26069544764906816,0,Telecommunications,Europe,Netherlands,Unrecognized provider,True,FN
+sparklight.com,group_01547,UNRESOLVED,1,combined_association,0.2209363077855607,0,Telecommunications,North America,United States,Unrecognized provider,False,FN
+flysafarilink.com,group_01556,UNRESOLVED,1,combined_association,0.26707900155135184,0,Transport and logistics,Africa and Middle East,Kenya,Unrecognized provider,False,FN
+flyvaluejet.com,group_01566,UNRESOLVED,1,combined_association,0.3262049980318656,0,Transport and logistics,Africa and Middle East,Nigeria,Unrecognized provider,False,FN
+continental.com,group_01666,UNRESOLVED,1,combined_association,0.3844955899765914,0,Transport and logistics,North America,United States,Unrecognized provider,True,FN
+mesa-air.com,group_01668,UNRESOLVED,1,combined_association,0.43633365095299076,0,Transport and logistics,North America,United States,Unrecognized provider,False,FN

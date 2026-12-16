@@ -1,0 +1,51 @@
+sector,region,target,selected,shortage,pool_rows,selected_source_matched
+Banking and finance,Africa and Middle East,46,46,0,67,30
+Banking and finance,Asia,46,46,0,104,34
+Banking and finance,Europe,46,46,0,150,46
+Banking and finance,Latin America,46,46,0,69,46
+Banking and finance,North America,46,46,0,117,46
+Education,Africa and Middle East,46,46,0,146,46
+Education,Asia,46,46,0,192,46
+Education,Europe,46,46,0,214,46
+Education,Latin America,46,46,0,184,46
+Education,North America,46,46,0,184,46
+Energy,Africa and Middle East,46,2,44,2,1
+Energy,Asia,46,17,29,17,12
+Energy,Europe,46,46,0,139,46
+Energy,Latin America,46,10,36,10,5
+Energy,North America,46,46,0,107,44
+Government,Africa and Middle East,46,46,0,223,46
+Government,Asia,46,46,0,175,46
+Government,Europe,46,46,0,166,46
+Government,Latin America,46,46,0,169,46
+Government,North America,46,46,0,155,34
+Healthcare,Africa and Middle East,46,46,0,156,16
+Healthcare,Asia,46,46,0,177,16
+Healthcare,Europe,46,46,0,193,46
+Healthcare,Latin America,46,46,0,171,44
+Healthcare,North America,46,46,0,219,46
+Insurance,Africa and Middle East,46,23,23,23,1
+Insurance,Asia,46,27,19,27,21
+Insurance,Europe,46,46,0,129,46
+Insurance,Latin America,46,7,39,7,3
+Insurance,North America,46,46,0,98,46
+Retail and e-commerce,Africa and Middle East,46,42,4,42,19
+Retail and e-commerce,Asia,46,46,0,140,46
+Retail and e-commerce,Europe,46,46,0,156,46
+Retail and e-commerce,Latin America,46,46,0,54,32
+Retail and e-commerce,North America,46,46,0,160,46
+Technology,Africa and Middle East,46,41,5,41,1
+Technology,Asia,46,46,0,133,19
+Technology,Europe,46,46,0,139,22
+Technology,Latin America,46,46,0,62,8
+Technology,North America,46,46,0,160,46
+Telecommunications,Africa and Middle East,46,3,43,3,2
+Telecommunications,Asia,46,11,35,11,7
+Telecommunications,Europe,46,46,0,83,45
+Telecommunications,Latin America,46,12,34,13,7
+Telecommunications,North America,46,37,9,40,26
+Transport and logistics,Africa and Middle East,46,46,0,102,18
+Transport and logistics,Asia,46,46,0,105,38
+Transport and logistics,Europe,46,46,0,172,37
+Transport and logistics,Latin America,46,46,0,70,7
+Transport and logistics,North America,46,46,0,178,28

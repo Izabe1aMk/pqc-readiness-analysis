@@ -1,0 +1,51 @@
+sector,region,candidates,labeled,positive,coverage,pqc_rate_among_labeled
+Banking and finance,Africa and Middle East,50,34,24,0.68,0.7058823529411765
+Banking and finance,Asia,50,37,24,0.74,0.6486486486486487
+Banking and finance,Europe,50,48,39,0.96,0.8125
+Banking and finance,Latin America,50,47,33,0.94,0.7021276595744681
+Banking and finance,North America,50,50,37,1.0,0.74
+Education,Africa and Middle East,50,50,14,1.0,0.28
+Education,Asia,50,49,15,0.98,0.30612244897959184
+Education,Europe,50,50,26,1.0,0.52
+Education,Latin America,50,47,17,0.94,0.3617021276595745
+Education,North America,50,49,27,0.98,0.5510204081632653
+Energy,Africa and Middle East,6,5,4,0.8333333333333334,0.8
+Energy,Asia,21,16,12,0.7619047619047619,0.75
+Energy,Europe,50,50,40,1.0,0.8
+Energy,Latin America,14,9,5,0.6428571428571429,0.5555555555555556
+Energy,North America,50,46,34,0.92,0.7391304347826086
+Government,Africa and Middle East,50,41,16,0.82,0.3902439024390244
+Government,Asia,50,47,30,0.94,0.6382978723404256
+Government,Europe,50,48,23,0.96,0.4791666666666667
+Government,Latin America,50,44,19,0.88,0.4318181818181818
+Government,North America,50,35,23,0.7,0.6571428571428571
+Healthcare,Africa and Middle East,50,17,9,0.34,0.5294117647058824
+Healthcare,Asia,50,19,7,0.38,0.3684210526315789
+Healthcare,Europe,50,46,27,0.92,0.5869565217391305
+Healthcare,Latin America,50,45,17,0.9,0.37777777777777777
+Healthcare,North America,50,49,28,0.98,0.5714285714285714
+Insurance,Africa and Middle East,27,5,3,0.18518518518518517,0.6
+Insurance,Asia,31,22,12,0.7096774193548387,0.5454545454545454
+Insurance,Europe,50,49,35,0.98,0.7142857142857143
+Insurance,Latin America,11,6,6,0.5454545454545454,1.0
+Insurance,North America,50,50,39,1.0,0.78
+Retail and e-commerce,Africa and Middle East,46,23,23,0.5,1.0
+Retail and e-commerce,Asia,50,50,32,1.0,0.64
+Retail and e-commerce,Europe,50,49,39,0.98,0.7959183673469388
+Retail and e-commerce,Latin America,50,35,31,0.7,0.8857142857142857
+Retail and e-commerce,North America,50,50,45,1.0,0.9
+Technology,Africa and Middle East,45,4,4,0.08888888888888889,1.0
+Technology,Asia,50,23,15,0.46,0.6521739130434783
+Technology,Europe,50,26,22,0.52,0.8461538461538461
+Technology,Latin America,50,12,11,0.24,0.9166666666666666
+Technology,North America,50,50,43,1.0,0.86
+Telecommunications,Africa and Middle East,7,6,6,0.8571428571428571,1.0
+Telecommunications,Asia,15,10,5,0.6666666666666666,0.5
+Telecommunications,Europe,50,49,37,0.98,0.7551020408163265
+Telecommunications,Latin America,16,11,7,0.6875,0.6363636363636364
+Telecommunications,North America,41,29,24,0.7073170731707317,0.8275862068965517
+Transport and logistics,Africa and Middle East,50,22,18,0.44,0.8181818181818182
+Transport and logistics,Asia,50,41,31,0.82,0.7560975609756098
+Transport and logistics,Europe,50,40,36,0.8,0.9
+Transport and logistics,Latin America,50,11,9,0.22,0.8181818181818182
+Transport and logistics,North America,50,31,27,0.62,0.8709677419354839

@@ -1,0 +1,33 @@
+sample_id,organization_name,official_domain_candidate,country,region,sector,metadata_status,pqc_status
+PQC-011,DBS Bank,dbs.com,Singapore,Asia,Banking and finance,PROVISIONALLY_CORROBORATED,UNKNOWN
+PQC-015,Banco de Chile,bancochile.cl,Chile,Latin America,Banking and finance,PROVISIONALLY_CORROBORATED,UNKNOWN
+PQC-018,Access Bank,accessbankplc.com,Nigeria,Africa and Middle East,Banking and finance,PROVISIONALLY_CORROBORATED,UNKNOWN
+PQC-022,Cleveland Clinic,clevelandclinic.org,United States,North America,Healthcare,PROVISIONALLY_CORROBORATED,UNKNOWN
+PQC-023,University Health Network,uhn.ca,Canada,North America,Healthcare,PROVISIONALLY_CORROBORATED,UNKNOWN
+PQC-031,Singapore General Hospital,sgh.com.sg,Singapore,Asia,Healthcare,PROVISIONALLY_CORROBORATED,UNKNOWN
+PQC-040,Cleveland Clinic Abu Dhabi,clevelandclinicabudhabi.ae,United Arab Emirates,Africa and Middle East,Healthcare,PROVISIONALLY_CORROBORATED,UNKNOWN
+PQC-044,Internal Revenue Service,irs.gov,United States,North America,Government,PROVISIONALLY_CORROBORATED,UNKNOWN
+PQC-063,IBM,ibm.com,United States,North America,Technology,PROVISIONALLY_CORROBORATED,UNKNOWN
+PQC-066,Nokia,nokia.com,Finland,Europe,Technology,PROVISIONALLY_CORROBORATED,UNKNOWN
+PQC-087,Deutsche Telekom,telekom.com,Germany,Europe,Telecommunications,PROVISIONALLY_CORROBORATED,UNKNOWN
+PQC-088,Telefónica,telefonica.com,Spain,Europe,Telecommunications,PROVISIONALLY_CORROBORATED,UNKNOWN
+PQC-103,Enbridge,enbridge.com,Canada,North America,Energy,PROVISIONALLY_CORROBORATED,UNKNOWN
+PQC-104,Pemex,pemex.com,Mexico,North America,Energy,PROVISIONALLY_CORROBORATED,UNKNOWN
+PQC-106,TotalEnergies,totalenergies.com,France,Europe,Energy,PROVISIONALLY_CORROBORATED,UNKNOWN
+PQC-109,ENEOS,eneos.co.jp,Japan,Asia,Energy,PROVISIONALLY_CORROBORATED,UNKNOWN
+PQC-110,NTPC,ntpc.co.in,India,Asia,Energy,PROVISIONALLY_CORROBORATED,UNKNOWN
+PQC-113,Petrobras,petrobras.com.br,Brazil,Latin America,Energy,PROVISIONALLY_CORROBORATED,UNKNOWN
+PQC-130,Indian Institute of Science,iisc.ac.in,India,Asia,Education,PROVISIONALLY_CORROBORATED,UNKNOWN
+PQC-137,University of Cape Town,uct.ac.za,South Africa,Africa and Middle East,Education,PROVISIONALLY_CORROBORATED,UNKNOWN
+PQC-138,University of Lagos,unilag.edu.ng,Nigeria,Africa and Middle East,Education,PROVISIONALLY_CORROBORATED,UNKNOWN
+PQC-142,Allstate,allstate.com,United States,North America,Insurance,PROVISIONALLY_CORROBORATED,UNKNOWN
+PQC-146,AXA,axa.com,France,Europe,Insurance,PROVISIONALLY_CORROBORATED,UNKNOWN
+PQC-160,Abu Dhabi National Insurance Company,adnic.ae,United Arab Emirates,Africa and Middle East,Insurance,PROVISIONALLY_CORROBORATED,UNKNOWN
+PQC-162,Amazon,amazon.com,United States,North America,Retail and e-commerce,PROVISIONALLY_CORROBORATED,UNKNOWN
+PQC-168,Ahold Delhaize,aholddelhaize.com,Netherlands,Europe,Retail and e-commerce,PROVISIONALLY_CORROBORATED,UNKNOWN
+PQC-175,Falabella,falabella.com,Chile,Latin America,Retail and e-commerce,PROVISIONALLY_CORROBORATED,UNKNOWN
+PQC-184,Grupo Aeroportuario del Pacífico,aeropuertosgap.com.mx,Mexico,North America,Transport and logistics,PROVISIONALLY_CORROBORATED,UNKNOWN
+PQC-191,Singapore Airlines,singaporeair.com,Singapore,Asia,Transport and logistics,PROVISIONALLY_CORROBORATED,UNKNOWN
+PQC-195,Aerolineas Argentinas,aerolineas.com.ar,Argentina,Latin America,Transport and logistics,PROVISIONALLY_CORROBORATED,UNKNOWN
+PQC-197,South African Airways,flysaa.com,South Africa,Africa and Middle East,Transport and logistics,PROVISIONALLY_CORROBORATED,UNKNOWN
+PQC-199,Kenya Airways,kenya-airways.com,Kenya,Africa and Middle East,Transport and logistics,PROVISIONALLY_CORROBORATED,UNKNOWN

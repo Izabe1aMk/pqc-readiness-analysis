@@ -1,0 +1,50 @@
+{
+  "split_sha256": "7363489d72f0de943835e3e38f0b66eb827b76934cf8ab4693b4a256f5aba2fc",
+  "clean_sha256": "8a2544430afb39629e59b6509a45e986c8eb7010796cb98aedea6d298d7d0107",
+  "winners": {
+    "rank_only": {
+      "model": "gradient_boosting",
+      "mean_cv_auc": 0.6166528370475739,
+      "features": [
+        "measurement_tranco_rank"
+      ]
+    },
+    "organization": {
+      "model": "gradient_boosting",
+      "mean_cv_auc": 0.7467302829144935,
+      "features": [
+        "measurement_tranco_rank",
+        "sector",
+        "country",
+        "region"
+      ]
+    },
+    "infrastructure_association": {
+      "model": "random_forest",
+      "mean_cv_auc": 0.8916251778093884,
+      "features": [
+        "measurement_tranco_rank",
+        "measurement_edge_provider",
+        "measurement_cert_key_alg",
+        "measurement_cert_key_bits",
+        "measurement_cert_issuer_org",
+        "measurement_cert_validity_days"
+      ]
+    },
+    "combined_association": {
+      "model": "random_forest",
+      "mean_cv_auc": 0.906220365101944,
+      "features": [
+        "measurement_tranco_rank",
+        "sector",
+        "country",
+        "region",
+        "measurement_edge_provider",
+        "measurement_cert_key_alg",
+        "measurement_cert_key_bits",
+        "measurement_cert_issuer_org",
+        "measurement_cert_validity_days"
+      ]
+    }
+  }
+}

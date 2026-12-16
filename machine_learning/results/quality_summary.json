@@ -1,0 +1,22 @@
+{
+  "input_rows": 2180,
+  "clean_labeled_rows": 1682,
+  "excluded_rows": 498,
+  "duplicate_domain_rows": 0,
+  "unknown_targets": 498,
+  "positive": 1110,
+  "classical": 572,
+  "groups": 1678,
+  "metadata_status": {
+    "UNRESOLVED": 1035,
+    "PARTIALLY_VERIFIED": 487,
+    "PARTIAL_REVIEW": 121,
+    "PROVISIONALLY_CORROBORATED": 32,
+    "CONFLICT_REVIEW": 7
+  },
+  "exclusions": {
+    "unknown_target;": 498
+  },
+  "input_sha256": "34003ee54be8b52943a7e113f18302212ac1841d0249f251bdefd0b89e16c4ce",
+  "snapshot": "bfbb69ce-c0fb-55ec-a86b-84107aaafcc4"
+}

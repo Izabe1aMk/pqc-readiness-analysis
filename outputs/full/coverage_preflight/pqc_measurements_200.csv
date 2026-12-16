@@ -1,0 +1,1 @@
+host,status,pqc_posture,pqc_kex_supported,tls_version,negotiated_group,edge_provider,is_cdn_fronted,tranco_rank,rank_tier,cert_key_alg,cert_key_bits,cert_sig_alg,cert_issuer_org,cert_validity_days,cert_verified,cert_pqc_sig,split_client_hello_bug,probed_at,openssl_version,source_version_id,source_url

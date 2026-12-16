@@ -1,0 +1,49 @@
+{
+  "seed": 42,
+  "input_sha256": "34003ee54be8b52943a7e113f18302212ac1841d0249f251bdefd0b89e16c4ce",
+  "clean_sha256": "8a2544430afb39629e59b6509a45e986c8eb7010796cb98aedea6d298d7d0107",
+  "split_sha256": "7363489d72f0de943835e3e38f0b66eb827b76934cf8ab4693b4a256f5aba2fc",
+  "train_rows": 1344,
+  "test_rows": 338,
+  "train_groups": 1342,
+  "test_groups": 336,
+  "train_classes": {
+    "1": 888,
+    "0": 456
+  },
+  "test_classes": {
+    "1": 222,
+    "0": 116
+  },
+  "feature_sets": {
+    "rank_only": [
+      "measurement_tranco_rank"
+    ],
+    "organization": [
+      "measurement_tranco_rank",
+      "sector",
+      "country",
+      "region"
+    ],
+    "infrastructure_association": [
+      "measurement_tranco_rank",
+      "measurement_edge_provider",
+      "measurement_cert_key_alg",
+      "measurement_cert_key_bits",
+      "measurement_cert_issuer_org",
+      "measurement_cert_validity_days"
+    ],
+    "combined_association": [
+      "measurement_tranco_rank",
+      "sector",
+      "country",
+      "region",
+      "measurement_edge_provider",
+      "measurement_cert_key_alg",
+      "measurement_cert_key_bits",
+      "measurement_cert_issuer_org",
+      "measurement_cert_validity_days"
+    ]
+  },
+  "grouping_limit": "Exact normalized names, QIDs and hosts; not full ownership resolution."
+}

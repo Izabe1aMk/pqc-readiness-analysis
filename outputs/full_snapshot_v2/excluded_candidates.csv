@@ -1,0 +1,5 @@
+organization_name,official_domain_candidate,official_website_source,country,region,sector,wikidata_qid,discovery_directory_url,discovery_class,country_iso,review_exclusion
+Triodos Bank,triodos.com,https://www.triodos.com/,United Kingdom,Europe,Banking and finance,Q688452,http://www.wikidata.org/entity/Q688452,http://www.wikidata.org/entity/Q22687,GB,country uncertain
+Nordic Executive List,nordicexecutivelist.com,https://nordicexecutivelist.com,Sweden,Europe,Technology,Q139569665,http://www.wikidata.org/entity/Q139569665,http://www.wikidata.org/entity/Q1058914,SE,sector uncertain
+GD Goenka Public School,gdgoenka.com,https://www.gdgoenka.com/secondary-education/,India,Asia,Retail and e-commerce,Q111182502,http://www.wikidata.org/entity/Q111182502,http://www.wikidata.org/entity/Q507619,IN,sector conflict
+Trans Nation Airways,midroc-ethiotechgroup.com,http://www.midroc-ethiotechgroup.com/TNA/TNA-HOME%20PAGE/TNA-HOME%20PAGE.html,Ethiopia,Africa and Middle East,Transport and logistics,Q4205546,http://www.wikidata.org/entity/Q4205546,http://www.wikidata.org/entity/Q46970,ET,unrelated website
