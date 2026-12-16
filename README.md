@@ -1,4 +1,30 @@
-# PQC Validator V2
+# PQC readiness analysis
+
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Izabe1aMk/pqc-readiness-analysis/blob/main/pqc-readiness.ipynb) · [View the notebook on GitHub](pqc-readiness.ipynb)
+
+How much can hosting, certificate and organization data tell us about whether a website negotiated post-quantum key exchange? This project follows 2,180 candidate domains from measurement validation through model evaluation.
+
+## Run the analysis
+
+Open the notebook in Colab and select **Runtime → Run all**. A CPU runtime is sufficient. The notebook downloads a fixed snapshot from this repository, reruns quality checks and refits the four selected classifiers. It uses saved training-fold comparisons, learning curves and sensitivity analyses. No API key is needed.
+
+| Published snapshot | Result |
+| --- | ---: |
+| Labeled domains | 1,682 |
+| Unknown outcomes excluded | 498 |
+| Training / held-out domains | 1,344 / 338 |
+| Combined random forest ROC AUC | 0.8719 |
+| Combined random forest balanced accuracy | 0.8064 |
+
+The outcome describes observed TLS negotiation at measurement time. It cannot establish organization-wide readiness. The notebook shows fresh scores beside the archived ROC AUC values so readers can see any variation.
+
+## Project files
+
+- [Integrated snapshot](outputs/full_snapshot_v2/pqc_integrated_200.csv) and [collection code](collect_pqc_api_v2.py)
+- [Training and evaluation scripts](machine_learning/) and [saved results](machine_learning/results/)
+- [Feature importance, sensitivity and error analysis](machine_learning/results/advanced_analysis/)
+
+## Original PQC Validator V2 instructions
 Input: validation_results.csv (original V1 results). Output: validation_v2.csv (already generated offline).
 
 Open this folder in VS Code and run in the terminal:
