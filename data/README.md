@@ -1,20 +1,18 @@
 # Data guide
 
-[Project](../README.md) · [Collection](../collection/README.md) · [Analysis](../machine_learning/README.md)
+[Project](../README.md) · [Detailed data dictionary](../docs/dataset_documentation.pdf) · [Validation history](../docs/development_history.md)
 
-Use [full_snapshot_v2](full_snapshot_v2/) for the study. Files ending in _200 retain historical names. Always inspect row counts. Earlier [test](test/), [medium](medium/) and [full discovery](full/) folders contain overlapping development runs and caches. Never concatenate them.
+The final study uses one source version. Begin with [integrated_dataset.csv](processed/integrated_dataset.csv) to audit all 2,180 candidates. Use [ml_dataset.csv](processed/ml_dataset.csv) with [split_assignments.csv](audit/split_assignments.csv) for the 1,682 labeled domains. Keep the original row order for reproducible seeded training.
 
-| Table | Grain and use |
+| Folder | Contents |
 |---|---|
-| [Discovery](full_snapshot_v2/discovered.csv) | One discovered candidate record. A hostname can appear across groups |
-| [Screening](full_snapshot_v2/coverage_screening_input.csv) | One eligible domain including the baseline |
-| [Sample](full_snapshot_v2/sampled.csv) | One selected addition with source membership |
-| [Website evidence](full_snapshot_v2/website_evidence.csv) | Response status and extracted page evidence |
-| [Metadata audit](full_snapshot_v2/metadata_review.csv) | Identity evidence distinct from country and sector claims |
-| [Expanded candidates](full_snapshot_v2/expanded_candidates.csv) | Baseline plus sampled additions before the final TLS join |
-| [Measurements](full_snapshot_v2/pqc_measurements_200.csv) | One matching host and its recorded TLS fields |
-| [Integrated input](full_snapshot_v2/pqc_integrated_200.csv) | 2,180 rows including unknown outcomes |
-| [Clean labels](../machine_learning/results/clean_labeled.csv) | 1,682 conclusive outcomes with group IDs |
+| [sources](sources/) | [Reviewed baseline](sources/reviewed_baseline.csv), [discovery](sources/discovered_organizations.csv), [screen](sources/screened_domains.csv), [sample](sources/sampled_organizations.csv), [website evidence](sources/website_evidence.csv) and [TLS measurements](sources/tls_measurements.csv) |
+| [processed](processed/) | [Expanded candidates](processed/expanded_candidates.csv), integrated observations and labeled modeling table |
+| [audit](audit/) | [Source membership](audit/source_membership.csv), [quota gaps](audit/sampling_shortages.csv), [manual exclusions](audit/excluded_candidates.csv), [metadata decisions](audit/metadata_validation.csv), [quality flags](audit/quality_audit_all.csv), [excluded rows](audit/excluded_rows.csv), [missing values](audit/missing_values.csv) and partition assignments |
+
+The baseline and expanded candidates retain historical fields for traceability. Only the final measurement join supplies labels. The membership file contains coverage flags for replaying selection without distributing the complete lookup cache.
+
+
 
 ## Field dictionary
 
@@ -31,4 +29,4 @@ Use [full_snapshot_v2](full_snapshot_v2/) for the study. Files ending in _200 re
 | measurement_pqc_kex_supported, measurement_pqc_posture, measurement_negotiated_group | Label evidence, excluded to prevent leakage |
 | observed_pqc_negotiation | 1 for observed hybrid PQC, 0 for conclusive classical negotiation, blank for unknown |
 
-A failed observation or inconsistent evidence cannot supply a negative label. The [audit](../machine_learning/results/quality_summary.json) records the source version, input digest and exclusions. The [manifest](../machine_learning/results/split_manifest.json) records checksums and group boundaries. Treat all source data under the original providers’ terms.
+A failed observation or inconsistent evidence cannot supply a negative label. The [audit](../results/manifests/quality_summary.json) records the source version, input digest and exclusions. The [manifest](../results/manifests/split_manifest.json) records checksums and group boundaries. Treat all source data under the original providers’ terms.
