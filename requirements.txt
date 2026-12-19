@@ -1,2 +1,2 @@
-pandas
-requests
+-r machine_learning/requirements.txt
+-r collection/expansion/requirements.txt

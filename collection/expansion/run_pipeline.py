@@ -13,10 +13,10 @@ CACHE = 'pqc_api_cache_200.json'
 MODES = ('test', 'medium', 'full')
 
 def merge_caches(root, out):
-    original = json.loads((root / CACHE).read_text(encoding='utf-8'))
+    original = json.loads((root / 'collection' / 'pilot' / CACHE).read_text(encoding='utf-8'))
     merged = {'table': original['table'], 'version': original['version'], 'records': dict(original['records'])}
-    sources = [root/'outputs'/m/CACHE for m in MODES]
-    sources += [root/'outputs'/m/'coverage_preflight'/CACHE for m in MODES]
+    sources = [root/'data'/m/CACHE for m in MODES]
+    sources += [root/'data'/m/'coverage_preflight'/CACHE for m in MODES]
     for path in sources:
         if not path.exists(): continue
         other = json.loads(path.read_text(encoding='utf-8'))
@@ -37,13 +37,13 @@ def merge_caches(root, out):
 def reuse_discovery(root, out):
     dest = out/'discovery_checkpoints_v2'; dest.mkdir(exist_ok=True)
     for mode in MODES:
-        src = root/'outputs'/mode/'discovery_checkpoints_v2'
+        src = root/'data'/mode/'discovery_checkpoints_v2'
         if src == dest: continue
         for file in src.glob('*.json'):
             if not (dest/file.name).exists(): shutil.copy2(file, dest/file.name)
 
 def collector(root, input_file, output, *flags):
-    subprocess.run([sys.executable, str(COLLECTOR), '--input', str(input_file), '--seed', str(root/'pqc_measurements_200.csv'), '--output-dir', str(output), *flags], check=True)
+    subprocess.run([sys.executable, str(COLLECTOR), '--input', str(input_file), '--seed', str(root/'collection'/'pilot'/'pqc_measurements_200.csv'), '--output-dir', str(output), *flags], check=True)
 
 def screening_input(out, base, budget, cache):
     """Round robin across strata; never inspect measurement outcomes."""
@@ -68,15 +68,15 @@ def main():
     p.add_argument('--mode', choices=MODES, default='test')
     p.add_argument('--contact', required=True)
     p.add_argument('--measure', action='store_true')
-    p.add_argument('--root', type=Path, default=Path(__file__).resolve().parent.parent)
+    p.add_argument('--root', type=Path, default=Path(__file__).resolve().parents[2])
     p.add_argument('--coverage-first', action='store_true', help='Prefer domains present in the published measurement source; changes sampling frame')
     p.add_argument('--max-new-lookups', type=int, default=600, help='Cap newly screened domains in this run; no extra final lookup in coverage-first mode')
     a = p.parse_args()
     if a.coverage_first and not a.measure: p.error('--coverage-first requires --measure (uses API allowance)')
     if a.max_new_lookups < 1: p.error('--max-new-lookups must be positive')
-    root = a.root.resolve(); out = root/'outputs'/a.mode; out.mkdir(parents=True, exist_ok=True)
-    base = root/'validation_v5_reviewed.csv'; quota = {'test':1,'medium':5,'full':46}[a.mode]
-    for file in (base,root/CACHE,root/'pqc_measurements_200.csv'):
+    root = a.root.resolve(); out = root/'data'/a.mode; out.mkdir(parents=True, exist_ok=True)
+    base = root/'collection'/'pilot'/'validation_v5_reviewed.csv'; quota = {'test':1,'medium':5,'full':46}[a.mode]
+    for file in (base,root/'collection'/'pilot'/CACHE,root/'collection'/'pilot'/'pqc_measurements_200.csv'):
         if not file.exists(): p.error('Missing '+str(file))
     reuse_discovery(root,out)
     importlib.import_module('01_discover_candidates').run(out,quota,a.contact)

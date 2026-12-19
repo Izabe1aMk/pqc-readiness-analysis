@@ -41,7 +41,7 @@ def run(out,quota,contact):
     out=Path(out); out.mkdir(parents=True,exist_ok=True)
     cache=out/'discovery_checkpoints_v2'; cache.mkdir(exist_ok=True)
     session=requests.Session(); session.headers['User-Agent']=f'UFAR-PQC-research/2.0 ({contact})'
-    base=out.parent.parent/'validation_v5_reviewed.csv'
+    base=out.parent.parent/'collection'/'pilot'/'validation_v5_reviewed.csv'
     old=set()
     norm=lambda h:str(h).lower().removeprefix('www.').rstrip('.')
     if base.exists(): old=set(pd.read_csv(base).official_domain_candidate.map(norm))

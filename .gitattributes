@@ -1,0 +1,5 @@
+*.csv -text
+*.json -text
+*.joblib -text
+*.png -text
+*.ipynb -text

@@ -23,7 +23,7 @@ def arguments(description):
     p.add_argument('--input',type=Path,help='Override integrated CSV path')
     p.add_argument('--out',type=Path,help='Override ML results directory')
     a=p.parse_args(); a.root=a.root.resolve()
-    a.input=(a.input or a.root/'outputs'/'full_snapshot_v2'/'pqc_integrated_200.csv').resolve()
+    a.input=(a.input or a.root/'data'/'full_snapshot_v2'/'pqc_integrated_200.csv').resolve()
     a.out=(a.out or a.root/'machine_learning'/'results').resolve()
     a.out.mkdir(parents=True,exist_ok=True)
     return a

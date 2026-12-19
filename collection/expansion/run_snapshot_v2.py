@@ -46,7 +46,7 @@ def reuse_html(root,out):
     dest=out/'website_cache_v3.json'
     cache=json.loads(dest.read_text(encoding='utf-8')) if dest.exists() else {}
     for mode in ('test','medium','full'):
-        path=root/'outputs'/mode/dest.name
+        path=root/'data'/mode/dest.name
         if path.exists():
             for key,row in json.loads(path.read_text(encoding='utf-8')).items():
                 # Only reuse successful HTML evidence, not old network failures.
@@ -62,10 +62,10 @@ def main():
     p.add_argument('--max-new-lookups',type=int,default=6000)
     a=p.parse_args()
     if a.max_new_lookups<1:p.error('Positive lookup budget required')
-    root=a.root.resolve(); base=root/'validation_v5_reviewed.csv'; source=root/'outputs'/'full'/'discovered.csv'
+    root=a.root.resolve(); base=root/'collection'/'pilot'/'validation_v5_reviewed.csv'; source=root/'data'/'full'/'discovered.csv'
     for path in (base,source):
         if not path.is_file():p.error('Missing '+str(path))
-    out=root/'outputs'/'full_snapshot_v2'; out.mkdir(parents=True,exist_ok=True)
+    out=root/'data'/'full_snapshot_v2'; out.mkdir(parents=True,exist_ok=True)
     copied=out/'discovered.csv'
     if not copied.exists():shutil.copy2(source,copied)
     elif copied.read_bytes()!=source.read_bytes():print('Using the frozen discovery pool in full_snapshot_v2; original full pool has changed.',flush=True)
