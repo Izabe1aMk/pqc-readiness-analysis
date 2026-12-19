@@ -4,6 +4,35 @@
 
 The final study uses one source version. Begin with [integrated_dataset.csv](processed/integrated_dataset.csv) to audit all 2,180 candidates. Use [ml_dataset.csv](processed/ml_dataset.csv) with [split_assignments.csv](audit/split_assignments.csv) for the 1,682 labeled domains. Keep the original row order for reproducible seeded training.
 
+## Read a real record
+
+These four rows illustrate the different outcomes. The index is zero-based, as in pandas. Each label refers to one archived observation, so it may differ from what a site negotiates today.
+
+| Index | Domain | Sector | Country | Observation | Label |
+|---:|---|---|---|---|---:|
+| 0 | jpmorganchase.com | Banking and finance | United States | PQC | 1 |
+| 9 | sbi.co.in | Banking and finance | India | Classical | 0 |
+| 257 | bankofmaharashtra.in | Banking and finance | India | Inconclusive | — |
+| 15 | bancogalicia.com | Banking and finance | Argentina | No match | — |
+
+A dash means the target is unknown. Both types of unknowns stay in the integrated table so the coverage calculations include them.
+
+## Where did the sample fall short?
+
+![Actual additions for each sector and region with a quota of 46](../results/figures/guide_sampling.png)
+
+Thirty-eight of 50 cells reached the target. For example, energy added only two candidates in Africa and the Middle East, compared with 46 in Europe. These counts exclude the original 200 domains.
+
+## Which observations have usable evidence?
+
+![Percentage of candidates with usable labels by sector, alongside missing feature percentages on labeled domains](../results/figures/guide_coverage.png)
+
+Education had usable labels for **245 of 250** candidates. Technology had **115 of 245**. This difference concerns coverage. Among those 115 labeled technology sites, 95 negotiated PQC. The 130 unknown cases prevent us from applying that rate to all 245 sites.
+
+Edge provider is missing for about 57% of labeled domains. We preserve this as an unknown category. A blank field does not prove the website lacks an edge provider.
+
+## Files by purpose
+
 | Folder | Contents |
 |---|---|
 | [sources](sources/) | [Reviewed baseline](sources/reviewed_baseline.csv), [discovery](sources/discovered_organizations.csv), [screen](sources/screened_domains.csv), [sample](sources/sampled_organizations.csv), [website evidence](sources/website_evidence.csv) and [TLS measurements](sources/tls_measurements.csv) |
